@@ -1,0 +1,40 @@
+/* ===============================
+   Tailwind base, components, utilities
+================================= */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===============================
+   Базовые глобальные стили
+================================= */
+body {
+  @apply bg-gray-50 text-gray-900 font-sans;
+  margin: 0;
+  padding: 0;
+}
+
+/* Стили для ссылок */
+a {
+  @apply text-blue-600 hover:text-blue-800 no-underline;
+}
+
+/* Стили для кнопок */
+button {
+  @apply px-4 py-2 rounded-md bg-blue-600 text-white hover:bg-blue-700 transition-colors;
+}
+
+/* Заголовки */
+h1, h2, h3, h4, h5, h6 {
+  @apply font-bold;
+}
+
+/* Изображения */
+img {
+  @apply max-w-full h-auto;
+}
+
+/* Скрытый элемент (например, для accessibility) */
+.sr-only {
+  @apply sr-only;
+}

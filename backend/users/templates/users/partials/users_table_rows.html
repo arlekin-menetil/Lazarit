@@ -1,0 +1,48 @@
+{% for user in users %}
+<tr>
+  <td>{{ user.id }}</td>
+
+  <td>
+    <a href="#"
+       class="user-info-link"
+       data-user-id="{{ user.id }}"
+       style="color:#2e7d32; text-decoration:none; font-weight:600;">
+      {{ user.username }}
+    </a>
+  </td>
+
+  <td>{{ user.email }}</td>
+  <td>{{ user.first_name }}</td>
+  <td>{{ user.last_name }}</td>
+
+  <!-- Роль: НЕ белая подложка, явный цвет текста -->
+  <td>
+    {% if user.is_superuser %}
+      Администратор
+    {% elif user.is_staff %}
+      Курьер
+    {% else %}
+      Пользователь
+    {% endif %}
+  </td>
+
+  <td>{{ user.date_joined|date:"d.m.Y H:i" }}</td>
+
+  <td>
+    <button class="button button-small btn-edit-user"
+            data-user-id="{{ user.id }}"
+            style="display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;">
+      Редактировать
+    </button>
+    <button class="button button-small btn-delete-user"
+            data-user-id="{{ user.id }}"
+            style="display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;background:#d9534f;color:#fff;border-color:#d43f3a;margin-left:6px;">
+      Удалить
+    </button>
+  </td>
+</tr>
+{% empty %}
+<tr>
+  <td colspan="8" style="text-align:center; color:#777;">{% trans "Пользователи не найдены" %}/td>
+</tr>
+{% endfor %}

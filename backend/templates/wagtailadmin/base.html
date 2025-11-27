@@ -1,0 +1,48 @@
+{% extends "wagtailadmin/base.html" %}
+{% load i18n static %}
+
+{% block branding_logo %}
+  {{ block.super }}
+
+  <div style="margin-top: 12px; text-align: center;">
+    <form action="{% url 'set_language' %}" method="post" style="display:inline-flex;gap:8px;">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.get_full_path }}">
+      {% get_current_language as current_language %}
+
+      <button name="language" value="ru" type="submit"
+              class="lang-flag {% if current_language == 'ru' %}active{% endif %}">
+        🇷🇺
+      </button>
+
+      <button name="language" value="uz" type="submit"
+              class="lang-flag {% if current_language == 'uz' %}active{% endif %}">
+        🇺🇿
+      </button>
+
+      <button name="language" value="en" type="submit"
+              class="lang-flag {% if current_language == 'en' %}active{% endif %}">
+        🇬🇧
+      </button>
+    </form>
+  </div>
+
+  <style>
+    .lang-flag {
+      border: none;
+      background: none;
+      font-size: 22px;
+      opacity: 0.5;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+    .lang-flag:hover {
+      opacity: 1;
+      transform: scale(1.1);
+    }
+    .lang-flag.active {
+      opacity: 1;
+      transform: scale(1.2);
+    }
+  </style>
+{% endblock %}

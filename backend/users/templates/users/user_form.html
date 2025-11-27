@@ -1,0 +1,154 @@
+<div style="background:#f9fafb; padding:20px; border-radius:8px; color:#2f3e35;">
+  <form id="userForm"
+        method="post"
+        {% if form_mode == "edit" %}
+          data-url="{% url 'edit_user' user_obj.id %}"
+        {% else %}
+          data-url="{% url 'add_user' %}"
+        {% endif %}>
+    {% csrf_token %}
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+      <!-- Имя пользователя -->
+      <div style="grid-column:1 / -1;">
+        <label style="font-weight:600;">{% trans "Имя пользователя" %}/label>
+        {{ form.username }}
+        <div class="error-text" data-field="username" style="color:#d32f2f; font-size:13px;"></div>
+      </div>
+
+      <!-- Имя -->
+      <div>
+        <label style="font-weight:600;">{% trans "Имя" %}/label>
+        {{ form.first_name }}
+        <div class="error-text" data-field="first_name" style="color:#d32f2f; font-size:13px;"></div>
+      </div>
+
+      <!-- Фамилия -->
+      <div>
+        <label style="font-weight:600;">{% trans "Фамилия" %}/label>
+        {{ form.last_name }}
+        <div class="error-text" data-field="last_name" style="color:#d32f2f; font-size:13px;"></div>
+      </div>
+
+      <!-- Email -->
+      <div style="grid-column:1 / -1;">
+        <label style="font-weight:600;">Email</label>
+        {{ form.email }}
+        <div class="error-text" data-field="email" style="color:#d32f2f; font-size:13px;"></div>
+      </div>
+
+      {% if form_mode == "add" %}
+      <!-- Пароль (только при добавлении) -->
+      <div style="grid-column:1 / -1;">
+        <label style="font-weight:600;">{% trans "Пароль" %}/label>
+        {{ form.password }}
+        <div class="error-text" data-field="password" style="color:#d32f2f; font-size:13px;"></div>
+      </div>
+      {% endif %}
+
+      <!-- Курьер и Сотрудник — на одной линии -->
+      <div style="display:flex; align-items:center; justify-content:space-between; grid-column:1 / -1;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          {{ form.is_courier }}
+          <label style="margin:0; font-weight:600;">{% trans "Курьер" %}/label>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          {{ form.is_staff }}
+          <label style="margin:0; font-weight:600;">{% trans "Сотрудник (доступ в админку)" %}/label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Кнопки -->
+    <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:24px;">
+      <button type="submit" class="button button-primary">{% trans "Сохранить" %}/button>
+      <button type="button" id="cancelModal" class="button">{% trans "Отмена" %}/button>
+    </div>
+  </form>
+</div>
+
+<script>
+(function(){
+  const form  = document.getElementById('userForm');
+  const modal = document.getElementById('userModal');
+  const cancelBtn = document.getElementById('cancelModal');
+
+  const getCookie = name => {
+    const value = `; ${document.cookie}`;
+    const parts = value.split(`; ${name}=`);
+    if (parts.length === 2) return decodeURIComponent(parts.pop().split(';').shift());
+  };
+  const CSRF = getCookie('csrftoken');
+
+  if (cancelBtn) cancelBtn.addEventListener('click', () => modal.style.display = 'none');
+
+  // Очистка ошибок
+  function clearErrors() {
+    document.querySelectorAll('.error-text').forEach(el => el.textContent = '');
+  }
+
+  // Отображение ошибок формы
+  function showErrors(errors) {
+    clearErrors();
+    for (const [field, msgs] of Object.entries(errors)) {
+      const el = document.querySelector(`.error-text[data-field="${field}"]`);
+      if (el) el.textContent = msgs.join(', ');
+    }
+  }
+
+  // Перезагрузка данных таблицы пользователей
+  function refreshUserTable() {
+    if (window.fetchUsers) {
+      window.fetchUsers();
+    } else {
+      window.location.reload();
+    }
+  }
+
+  // Повторная загрузка формы (для редактирования после сохранения)
+  async function reloadUserForm(url) {
+    try {
+      const res = await fetch(url);
+      const html = await res.text();
+      const modalBody = document.getElementById('modalBody');
+      modalBody.innerHTML = html;
+    } catch (err) {
+      console.error('Ошибка перезагрузки формы:', err);
+    }
+  }
+
+  // Основная логика отправки формы
+  if (form) {
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      clearErrors();
+
+      const formData = new FormData(form);
+      const url = form.getAttribute('data-url');
+
+      try {
+        const res = await fetch(url, {
+          method: 'POST',
+          headers: {
+            'X-Requested-With': 'XMLHttpRequest',
+            'X-CSRFToken': CSRF
+          },
+          body: formData
+        });
+
+        const data = await res.json();
+
+        if (data.success) {
+          modal.style.display = 'none';
+          refreshUserTable();
+        } else {
+          showErrors(data.errors || {});
+        }
+      } catch (err) {
+        console.error('Ошибка при сохранении пользователя:', err);
+        alert('Ошибка при сохранении пользователя.');
+      }
+    });
+  }
+})();
+</script>

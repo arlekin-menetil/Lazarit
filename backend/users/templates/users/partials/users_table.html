@@ -1,0 +1,30 @@
+<table class="listing full-width">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>{% trans "Имя пользователя" %}/th>
+            <th>Email</th>
+            <th>{% trans "Имя" %}/th>
+            <th>{% trans "Фамилия" %}/th>
+            <th>{% trans "Роль" %}/th>
+            <th>{% trans "Дата регистрации" %}/th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for user in users %}
+            <tr>
+                <td>{{ user.id }}</td>
+                <td>{{ user.username }}</td>
+                <td>{{ user.email }}</td>
+                <td>{{ user.first_name }}</td>
+                <td>{{ user.last_name }}</td>
+                <td>{{ user.role }}</td>
+                <td>{{ user.date_joined|date:"d.m.Y H:i" }}</td>
+                <td><a href="{% url 'user_detail' user.id %}" class="button button-small">{% trans "Подробнее" %}/a></td>
+            </tr>
+        {% empty %}
+            <tr><td colspan="8" style="text-align:center;">{% trans "Нет пользователей" %}/td></tr>
+        {% endfor %}
+    </tbody>
+</table>

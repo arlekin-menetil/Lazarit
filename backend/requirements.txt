@@ -1,0 +1,87 @@
+# =======================
+# Django + Wagtail
+# =======================
+Django==4.2.9
+Wagtail==6.2.2
+wagtail-modeladmin==2.1.0
+psycopg2-binary==2.9.9
+
+# =======================
+# API + интеграции
+# =======================
+djangorestframework==3.15.2
+djangorestframework-simplejwt==5.3.1   # 🔑 JWT аутентификация
+django-cors-headers==4.3.0
+django-filter==23.3
+drf-spectacular==0.27.1       # Автогенерация Swagger/OpenAPI
+requests==2.31.0
+pyfcm==1.5.4                  # Firebase Push Notifications ✅
+firebase-admin==7.1.0         # Firebase SDK
+
+# =======================
+# Контент и мультимедиа
+# =======================
+Pillow==10.1.0
+Willow==1.9.0
+beautifulsoup4==4.11.2
+draftjs-exporter==2.1.5
+anyascii==0.3.1
+
+# =======================
+# Структура данных
+# =======================
+django-modelcluster==6.2.1
+django-treebeard==4.7.1
+django-taggit==5.0.1
+
+# =======================
+# Работа с файлами / Excel
+# =======================
+openpyxl==3.1.3
+
+# =======================
+# Асинхронные задачи
+# =======================
+celery==5.3.1
+redis==5.0.0
+django-celery-beat==2.5.0
+django-celery-results==2.5.1
+
+# =======================
+# WebSocket / Realtime (Chat)
+# =======================
+channels==4.1.0
+channels-redis==4.2.0
+
+# =======================
+# Безопасность / настройки
+# =======================
+pycryptodome==3.18.0
+python-dotenv==1.0.0
+django-environ==0.9.0
+
+# =======================
+# Внутренние зависимости Django
+# =======================
+asgiref==3.8.1
+sqlparse==0.4.4
+pytz==2025.2
+
+# =======================
+# Dev / Отладка (рекомендуется для разработки)
+# =======================
+django-debug-toolbar==4.3.0   # удобный дебаг
+black==24.2.0                 # автоформатирование кода
+isort==5.13.2                 # сортировка импортов
+django-extensions==3.2.3      # 💡 полезные команды: show_urls, shell_plus и др.
+
+# =======================
+# Импорт / экспорт данных
+# =======================
+django-import-export==3.3.6
+pandas==2.2.2
+
+# =======================
+# Интернационализация / Переводы
+# =======================
+django-languages-plus==2.1.1
