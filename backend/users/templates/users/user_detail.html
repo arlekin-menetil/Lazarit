@@ -1,45 +1,80 @@
 {% extends "wagtailadmin/base.html" %}
-{% load wagtailadmin_tags %}
+{% load wagtailadmin_tags i18n %}
 
-{% block titletag %}Профиль пользователя{% endblock %}
+{% block titletag %}{% trans "Профиль пользователя" %}{% endblock %}
+
 {% block content %}
-    <header class="nice-padding">
-        <h1>Профиль пользователя: {{ user_obj.username }}</h1>
-        <a href="{% url 'all_users' %}" class="button">{% trans "← Назад к списку" %}/a>
-    </header>
+<header class="nice-padding">
+    <h1>{% trans "Профиль пользователя" %}: {{ user_obj.username }}</h1>
 
-    <div class="nice-padding">
+    <a href="{% url 'all_users' %}" class="button">
+        {% trans "← Назад к списку" %}
+    </a>
+</header>
+
+<div class="nice-padding">
+    <table class="listing full-width">
+        <tbody>
+            <tr><th>ID</th><td>{{ user_obj.id }}</td></tr>
+
+            <tr>
+                <th>{% trans "Имя пользователя" %}</th>
+                <td>{{ user_obj.username }}</td>
+            </tr>
+
+            <tr><th>Email</th><td>{{ user_obj.email }}</td></tr>
+
+            <tr>
+                <th>{% trans "Имя" %}</th>
+                <td>{{ user_obj.first_name }}</td>
+            </tr>
+
+            <tr>
+                <th>{% trans "Фамилия" %}</th>
+                <td>{{ user_obj.last_name }}</td>
+            </tr>
+
+            <tr>
+                <th>{% trans "Дата регистрации" %}</th>
+                <td>{{ user_obj.date_joined|date:"d.m.Y H:i" }}</td>
+            </tr>
+
+            <tr>
+                <th>{% trans "Активен" %}</th>
+                <td>{{ user_obj.is_active|yesno:"Да,Нет" }}</td>
+            </tr>
+
+            <tr>
+                <th>{% trans "Сотрудник" %}</th>
+                <td>{{ user_obj.is_staff|yesno:"Да,Нет" }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3 style="margin-top:20px;">{% trans "Информация по заказам" %}</h3>
+
+    {% if orders %}
         <table class="listing full-width">
+            <thead>
+                <tr>
+                    <th>{% trans "ID заказа" %}</th>
+                    <th>{% trans "Дата" %}</th>
+                    <th>{% trans "Статус" %}</th>
+                </tr>
+            </thead>
             <tbody>
-                <tr><th>ID</th><td>{{ user_obj.id }}</td></tr>
-                <tr><th>{% trans "Имя пользователя" %}/th><td>{{ user_obj.username }}</td></tr>
-                <tr><th>Email</th><td>{{ user_obj.email }}</td></tr>
-                <tr><th>{% trans "Имя" %}/th><td>{{ user_obj.first_name }}</td></tr>
-                <tr><th>{% trans "Фамилия" %}/th><td>{{ user_obj.last_name }}</td></tr>
-                <tr><th>{% trans "Дата регистрации" %}/th><td>{{ user_obj.date_joined|date:"d.m.Y H:i" }}</td></tr>
-                <tr><th>{% trans "Активен" %}/th><td>{{ user_obj.is_active|yesno:"Да,Нет" }}</td></tr>
-                <tr><th>{% trans "Сотрудник" %}/th><td>{{ user_obj.is_staff|yesno:"Да,Нет" }}</td></tr>
+                {% for order in orders %}
+                    <tr>
+                        <td>{{ order.id }}</td>
+                        <td>{{ order.created_at|date:"d.m.Y H:i" }}</td>
+                        <td>{{ order.status }}</td>
+                    </tr>
+                {% endfor %}
             </tbody>
         </table>
+    {% else %}
+        <p>{% trans "У пользователя пока нет заказов." %}</p>
+    {% endif %}
+</div>
 
-        <h3 style="margin-top:20px;">{% trans "Информация по заказам" %}/h3>
-        {% if orders %}
-            <table class="listing full-width">
-                <thead>
-                    <tr><th>{% trans "ID заказа" %}/th><th>{% trans "Дата" %}/th><th>{% trans "Статус" %}/th></tr>
-                </thead>
-                <tbody>
-                    {% for order in orders %}
-                        <tr>
-                            <td>{{ order.id }}</td>
-                            <td>{{ order.created_at|date:"d.m.Y H:i" }}</td>
-                            <td>{{ order.status }}</td>
-                        </tr>
-                    {% endfor %}
-                </tbody>
-            </table>
-        {% else %}
-            <p>{% trans "У пользователя пока нет заказов." %}/p>
-        {% endif %}
-    </div>
 {% endblock %}

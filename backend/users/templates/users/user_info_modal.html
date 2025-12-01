@@ -1,30 +1,70 @@
 <div style="padding:10px;">
-  <h3 style="color:#2e7d32; margin-bottom:10px;">{% trans "Информация о пользователе" %}/h3>
+  <h3 style="color:#2e7d32; margin-bottom:10px;">{% trans "Информация о пользователе" %}</h3>
 
   <p><strong>ID:</strong> {{ u.id }}</p>
-  <p><strong>{% trans "Имя пользователя:" %}/strong> {{ u.username }}</p>
-  <p><strong>{% trans "Имя:" %}/strong> {{ u.first_name }}</p>
-  <p><strong>{% trans "Фамилия:" %}/strong> {{ u.last_name }}</p>
+
+  <p>
+    <strong>{% trans "Имя пользователя:" %}</strong>
+    {{ u.username }}
+  </p>
+
+  <p>
+    <strong>{% trans "Имя:" %}</strong>
+    {{ u.first_name }}
+  </p>
+
+  <p>
+    <strong>{% trans "Фамилия:" %}</strong>
+    {{ u.last_name }}
+  </p>
+
   <p><strong>Email:</strong> {{ u.email }}</p>
-  <p><strong>{% trans "Дата регистрации:" %}/strong> {{ u.date_joined|date:"d.m.Y H:i" }}</p>
+
+  <p>
+    <strong>{% trans "Дата регистрации:" %}</strong>
+    {{ u.date_joined|date:"d.m.Y H:i" }}
+  </p>
 
   <hr style="margin:10px 0; border-color:#ccc;">
 
-  <p><strong>{% trans "Роль:" %}/strong>
-    {% if u.is_superuser %}Администратор
-    {% elif u.is_courier %}Курьер
-    {% else %}Пользователь{% endif %}
+  <p>
+    <strong>{% trans "Роль:" %}</strong>
+    {% if u.is_superuser %}
+      {% trans "Администратор" %}
+    {% elif u.is_courier %}
+      {% trans "Курьер" %}
+    {% else %}
+      {% trans "Пользователь" %}
+    {% endif %}
   </p>
 
   {% if u.is_courier %}
-  <hr style="margin:10px 0; border-color:#ccc;">
-  <h4 style="color:#2e7d32; margin-bottom:6px;">{% trans "Активность курьера" %}/h4>
-  <p><strong>{% trans "Завершённых доставок:" %}/strong> {{ courier_completed_orders }}</p>
-  <p><strong>{% trans "Активных заказов:" %}/strong> {{ courier_active_orders }}</p>
-  <p><strong>{% trans "Последняя доставка:" %}/strong>
-    {% if last_delivery %}{{ last_delivery|date:"d.m.Y H:i" }}{% else %}нет данных{% endif %}
-  </p>
+    <hr style="margin:10px 0; border-color:#ccc;">
+    <h4 style="color:#2e7d32; margin-bottom:6px;">{% trans "Активность курьера" %}</h4>
+
+    <p>
+      <strong>{% trans "Завершённых доставок:" %}</strong>
+      {{ courier_completed_orders }}
+    </p>
+
+    <p>
+      <strong>{% trans "Активных заказов:" %}</strong>
+      {{ courier_active_orders }}
+    </p>
+
+    <p>
+      <strong>{% trans "Последняя доставка:" %}</strong>
+      {% if last_delivery %}
+        {{ last_delivery|date:"d.m.Y H:i" }}
+      {% else %}
+        {% trans "нет данных" %}
+      {% endif %}
+    </p>
+
   {% else %}
-  <p><strong>{% trans "Количество заказов:" %}/strong> {{ orders_count }}</p>
+    <p>
+      <strong>{% trans "Количество заказов:" %}</strong>
+      {{ orders_count }}
+    </p>
   {% endif %}
 </div>

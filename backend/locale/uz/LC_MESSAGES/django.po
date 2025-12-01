@@ -1,0 +1,1214 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Lazarit\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-01 12:43+0500\n"
+"PO-Revision-Date: 2025-12-01 12:43+0500\n"
+"Last-Translator: ChatGPT\n"
+"Language-Team: Uzbek\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: chat/models.py:10
+msgid "Название комнаты"
+msgstr "Xona nomi"
+
+#: chat/models.py:11 marketing/models.py:143 notifications/models.py:48
+#: notifications/models.py:91 notifications/models.py:172 orders/models.py:17
+#: orders/models.py:95 shop/models.py:32 shop/models.py:110 shop/models.py:233
+#: shop/models.py:309
+msgid "Дата создания"
+msgstr "Yaratilgan sana"
+
+#: chat/models.py:14
+msgid "Чат-комната"
+msgstr "Chat xonasi"
+
+#: chat/models.py:15
+msgid "Чат-комнаты"
+msgstr "Chat xonalari"
+
+#: chat/models.py:26 orders/admin.py:65 orders/models.py:85 orders/views.py:232
+#: payme_integration/admin.py:11
+msgid "Клиент"
+msgstr "Mijoz"
+
+#: chat/models.py:27 orders/models.py:93 users/models.py:7
+#: users/templates/users/all_users.html:77
+#: users/templates/users/partials/users_table.html:41
+#: users/templates/users/partials/users_table_rows.html:26
+#: users/templates/users/user_form.html:55
+#: users/templates/users/user_info_modal.html:35
+msgid "Курьер"
+msgstr "Kuryer"
+
+#: chat/models.py:28
+msgid "Техподдержка"
+msgstr "Texnik yordam"
+
+#: chat/models.py:29 users/templates/users/all_users.html:78
+msgid "Админ"
+msgstr "Admin"
+
+#: chat/models.py:32 chat/models.py:50
+msgid "Комната"
+msgstr "Xona"
+
+#: chat/models.py:33 marketing/models.py:176 notifications/models.py:15
+#: notifications/models.py:151 orders/models.py:15 shop/models.py:147
+#: shop/models.py:177 shop/models.py:223 shop/models.py:297 users/models.py:13
+#: users/models.py:41 users/templates/users/all_users.html:76
+#: users/templates/users/partials/users_table.html:43
+#: users/templates/users/partials/users_table_rows.html:28
+#: users/templates/users/user_info_modal.html:37
+msgid "Пользователь"
+msgstr "Foydalanuvchi"
+
+#: chat/models.py:34 users/templates/users/all_users.html:99
+#: users/templates/users/partials/users_table.html:11
+msgid "Роль"
+msgstr "Rol"
+
+#: chat/models.py:35
+msgid "Дата присоединения"
+msgstr "Qo‘shilgan sana"
+
+#: chat/models.py:39
+msgid "Участник чата"
+msgstr "Chat ishtirokchisi"
+
+#: chat/models.py:40
+msgid "Участники чатов"
+msgstr "Chat ishtirokchilari"
+
+#: chat/models.py:51
+msgid "Отправитель"
+msgstr "Yuboruvchi"
+
+#: chat/models.py:52 chat/models.py:57 notifications/models.py:77
+#: notifications/models.py:158
+msgid "Сообщение"
+msgstr "Xabar"
+
+#: chat/models.py:53
+msgid "Файл"
+msgstr "Fayl"
+
+#: chat/models.py:54
+msgid "Время отправки"
+msgstr "Yuborilgan vaqt"
+
+#: chat/models.py:58 lazarit/wagtail_admins.py:268
+msgid "Сообщения"
+msgstr "Xabarlar"
+
+#: chat/views.py:41
+msgid "Новое сообщение"
+msgstr "Yangi xabar"
+
+#: core/management/commands/update_translations.py:9
+msgid "Автоматически обновляет все переводы (makemessages + compilemessages)"
+msgstr ""
+"Barcha tarjimalarni avtomatik yangilaydi (makemessages + compilemessages)"
+
+#: core/templatetags/translate_actions.py:7
+msgid "Перемещено под корень"
+msgstr "Ildizga ko‘chirildi"
+
+#: core/templatetags/translate_actions.py:8
+msgid "Отредактировано"
+msgstr "Tahrirlandi"
+
+#: core/templatetags/translate_actions.py:9
+msgid "Черновик сохранён"
+msgstr "Qoralama saqlandi"
+
+#: core/templatetags/translate_actions.py:10
+msgid "Страница"
+msgstr "Sahifa"
+
+#: core/templatetags/translate_actions.py:11
+msgid "Сайт"
+msgstr "Sayt"
+
+#: lazarit/settings.py:167
+msgid "Русский"
+msgstr "Rus tili"
+
+#: lazarit/settings.py:168
+msgid "O‘zbekcha"
+msgstr "O‘zbekcha"
+
+#: lazarit/settings.py:169
+msgid "English"
+msgstr "Ingliz tili"
+
+#: lazarit/wagtail_admins.py:43 shop/models.py:119
+msgid "Товары"
+msgstr "Mahsulotlar"
+
+#: lazarit/wagtail_admins.py:70 shop/models.py:98
+msgid "Изображение"
+msgstr "Rasm"
+
+#: lazarit/wagtail_admins.py:80
+msgid "Товары успешно импортированы!"
+msgstr "Mahsulotlar muvaffaqiyatli import qilindi!"
+
+#: lazarit/wagtail_admins.py:90
+msgid "Рейтинг"
+msgstr "Reyting"
+
+#: lazarit/wagtail_admins.py:141
+#, python-format
+msgid "Импорт завершён: %(created)s создано, %(updated)s обновлено."
+msgstr "Import tugadi: %(created)s yaratildi, %(updated)s yangilandi."
+
+#: lazarit/wagtail_admins.py:160 shop/models.py:37
+msgid "Категории"
+msgstr "Kategoriyalar"
+
+#: lazarit/wagtail_admins.py:172 shop/models.py:314
+msgid "Отзывы"
+msgstr "Sharhlar"
+
+#: lazarit/wagtail_admins.py:184
+msgid "Отзыв (фрагмент)"
+msgstr "Sharh (qisqa matn)"
+
+#: lazarit/wagtail_admins.py:192 orders/models.py:20 orders/models.py:37
+#: shop/models.py:195 shop/models.py:196
+msgid "Корзина"
+msgstr "Savat"
+
+#: lazarit/wagtail_admins.py:204 orders/models.py:106 shop/models.py:242
+msgid "Заказы"
+msgstr "Buyurtmalar"
+
+#: lazarit/wagtail_admins.py:214 shop/models.py:273
+msgid "Элементы заказов"
+msgstr "Buyurtma elementlari"
+
+#: lazarit/wagtail_admins.py:223
+msgid "Корзины (сессии)"
+msgstr "Savatchalar (sessiyalar)"
+
+#: lazarit/wagtail_admins.py:230
+msgid "Товары в корзинах"
+msgstr "Savatdagi mahsulotlar"
+
+#: lazarit/wagtail_admins.py:237
+msgid "Логи статусов заказов"
+msgstr "Buyurtma holatlari jurnali"
+
+#: lazarit/wagtail_admins.py:250 lazarit/wagtail_admins.py:383
+msgid "Чаты"
+msgstr "Chatlar"
+
+#: lazarit/wagtail_admins.py:259
+msgid "Участники чата"
+msgstr "Chat ishtirokchilari"
+
+#: lazarit/wagtail_admins.py:280 marketing/models.py:45
+msgid "Кампании"
+msgstr "Kampaniyalar"
+
+#: lazarit/wagtail_admins.py:290 marketing/models.py:40 marketing/models.py:87
+msgid "Сегменты"
+msgstr "Segmentlar"
+
+#: lazarit/wagtail_admins.py:299 marketing/models.py:148
+msgid "Шаблоны сообщений"
+msgstr "Xabar shablonlari"
+
+#: lazarit/wagtail_admins.py:309 marketing/models.py:201
+msgid "Логи кампаний"
+msgstr "Kampaniya jurnallari"
+
+#: lazarit/wagtail_admins.py:319 marketing/models.py:260
+msgid "Промокоды"
+msgstr "Promokodlar"
+
+#: lazarit/wagtail_admins.py:330
+msgid "Группы пользователей"
+msgstr "Foydalanuvchi guruhlari"
+
+#: lazarit/wagtail_admins.py:337 lazarit/wagtail_admins.py:403
+#: notifications/models.py:177
+msgid "Уведомления"
+msgstr "Bildirishnomalar"
+
+#: lazarit/wagtail_admins.py:346
+msgid "Подписки"
+msgstr "Obunalar"
+
+#: lazarit/wagtail_admins.py:355 notifications/models.py:96
+msgid "Шаблоны уведомлений"
+msgstr "Bildirishnoma shablonlari"
+
+#: lazarit/wagtail_admins.py:366
+msgid "Магазин и заказы"
+msgstr "Do‘kon va buyurtmalar"
+
+#: lazarit/wagtail_admins.py:390
+msgid "Маркетинг"
+msgstr "Marketing"
+
+#: marketing/models.py:16 marketing/models.py:59
+msgid "Название"
+msgstr "Nomi"
+
+#: marketing/models.py:20 shop/models.py:76
+msgid "Описание"
+msgstr "Tavsif"
+
+#: marketing/models.py:24
+msgid "Дата начала"
+msgstr "Boshlanish sanasi"
+
+#: marketing/models.py:29
+msgid "Дата окончания"
+msgstr "Tugash sanasi"
+
+#: marketing/models.py:33
+msgid "Активна"
+msgstr "Faol"
+
+#: marketing/models.py:44 marketing/models.py:126 marketing/models.py:170
+#: marketing/models.py:255
+msgid "Кампания"
+msgstr "Kampaniya"
+
+#: marketing/models.py:64 notifications/models.py:45 users/models.py:14
+#: users/wagtail_hooks.py:203
+msgid "Пользователи"
+msgstr "Foydalanuvchilar"
+
+#: marketing/models.py:69 marketing/models.py:70
+msgid "Минимальное число заказов"
+msgstr "Minimal buyurtmalar soni"
+
+#: marketing/models.py:75 marketing/models.py:76
+msgid "Дата регистрации после"
+msgstr "Ro‘yxatdan o‘tish sanasi dan keyin"
+
+#: marketing/models.py:81 marketing/models.py:82
+msgid "Активен последние X дней"
+msgstr "Oxirgi X kunda faol"
+
+#: marketing/models.py:86
+msgid "Сегмент"
+msgstr "Segment"
+
+#: marketing/models.py:117 marketing/models.py:161
+msgid "Email"
+msgstr "Email"
+
+#: marketing/models.py:118 marketing/models.py:162
+msgid "Push Notification"
+msgstr "Push xabarnoma"
+
+#: marketing/models.py:119 marketing/models.py:163
+msgid "SMS"
+msgstr "SMS"
+
+#: marketing/models.py:130 notifications/models.py:74
+#: notifications/models.py:155
+msgid "Заголовок"
+msgstr "Sarlavha"
+
+#: marketing/models.py:133
+msgid "Текст сообщения"
+msgstr "Xabar matni"
+
+#: marketing/models.py:139 notifications/models.py:164
+msgid "Тип"
+msgstr "Turi"
+
+#: marketing/models.py:147
+msgid "Шаблон сообщения"
+msgstr "Xabar shabloni"
+
+#: marketing/models.py:181
+msgid "Тип сообщения"
+msgstr "Xabar turi"
+
+#: marketing/models.py:186 orders/models.py:101 orders/views.py:232
+#: shop/models.py:229 users/templates/users/user_detail.html:62
+msgid "Статус"
+msgstr "Holati"
+
+#: marketing/models.py:191
+msgid "Дата отправки"
+msgstr "Yuborilgan sana"
+
+#: marketing/models.py:196
+msgid "Сообщение об ошибке"
+msgstr "Xato xabari"
+
+#: marketing/models.py:200
+msgid "Лог кампании"
+msgstr "Kampaniya jurnali"
+
+#: marketing/models.py:216
+msgid "Код"
+msgstr "Kod"
+
+#: marketing/models.py:220
+msgid "Скидка (%)"
+msgstr "Chegirma (%)"
+
+#: marketing/models.py:221
+msgid "Скидка в процентах"
+msgstr "Foizli chegirma"
+
+#: marketing/models.py:228
+msgid "Фиксированная скидка"
+msgstr "Belgilangan chegirma"
+
+#: marketing/models.py:229
+msgid "Фиксированная скидка в валюте"
+msgstr "Valyutadagi belgilangan chegirma"
+
+#: marketing/models.py:233
+msgid "Действует с"
+msgstr "Boshlanish sanasi"
+
+#: marketing/models.py:238
+msgid "Действует до"
+msgstr "Yakunlanish sanasi"
+
+#: marketing/models.py:242
+msgid "Лимит использований"
+msgstr "Foydalanish limiti"
+
+#: marketing/models.py:243
+msgid "Сколько раз можно использовать"
+msgstr "Necha marta foydalanish mumkin"
+
+#: marketing/models.py:247
+msgid "Использовано"
+msgstr "Foydalanilgan"
+
+#: marketing/models.py:259
+msgid "Промокод"
+msgstr "Promokod"
+
+#: marketing/views.py:37
+msgid "Кампания запущена"
+msgstr "Kampaniya ishga tushirilgan"
+
+#: notifications/models.py:21 orders/models.py:43 orders/models.py:155
+#: shop/models.py:118 shop/models.py:153 shop/models.py:183 shop/models.py:259
+#: shop/models.py:291
+msgid "Товар"
+msgstr "Mahsulot"
+
+#: notifications/models.py:24
+msgid "Дата подписки"
+msgstr "Obuna sanasi"
+
+#: notifications/models.py:28
+msgid "Подписка на товар"
+msgstr "Mahsulotga obuna"
+
+#: notifications/models.py:29
+msgid "Подписки на товары"
+msgstr "Mahsulotlarga obunalar"
+
+#: notifications/models.py:34
+msgid "Без названия"
+msgstr "Nomsiz"
+
+#: notifications/models.py:41
+msgid "Название группы"
+msgstr "Guruh nomi"
+
+#: notifications/models.py:52
+msgid "Группа уведомлений"
+msgstr "Bildirishnoma guruhi"
+
+#: notifications/models.py:53
+msgid "Группы уведомлений"
+msgstr "Bildirishnoma guruhlari"
+
+#: notifications/models.py:67 notifications/models.py:140
+msgid "Акция"
+msgstr "Aksiya"
+
+#: notifications/models.py:68 notifications/models.py:141 orders/models.py:105
+#: orders/models.py:149 orders/models.py:183 shop/models.py:241
+#: shop/models.py:254
+msgid "Заказ"
+msgstr "Buyurtma"
+
+#: notifications/models.py:69 notifications/models.py:142
+msgid "Системное"
+msgstr "Tizimga oid"
+
+#: notifications/models.py:83
+msgid "Тип уведомления"
+msgstr "Bildirishnoma turi"
+
+#: notifications/models.py:87
+msgid "Отправить всем"
+msgstr "Barchaga yuborish"
+
+#: notifications/models.py:95
+msgid "Шаблон уведомления"
+msgstr "Bildirishnoma shabloni"
+
+#: notifications/models.py:168
+msgid "Прочитано"
+msgstr "O‘qilgan"
+
+#: notifications/models.py:176
+msgid "Уведомление"
+msgstr "Bildirishnoma"
+
+#: notifications/models.py:181
+msgid "Все"
+msgstr "Hammasi"
+
+#: notifications/signals.py:19 notifications/signals.py:25
+#, python-format
+msgid "%(name)s снова в наличии!"
+msgstr "%(name)s yana mavjud!"
+
+#: notifications/signals.py:20
+#, python-format
+msgid "Товар %(name)s доступен для заказа."
+msgstr "Mahsulot %(name)s buyurtma uchun mavjud."
+
+#: notifications/signals.py:26
+msgid "Вы можете заказать товар прямо сейчас."
+msgstr "Hozir mahsulotni buyurtma qilishingiz mumkin."
+
+#: notifications/signals.py:38 notifications/signals.py:44
+msgid "Заказ создан"
+msgstr "Buyurtma yaratildi"
+
+#: notifications/signals.py:39
+#, python-format
+msgid "Ваш заказ №%(id)s оформлен и ожидает оплаты."
+msgstr "Buyurtmangiz №%(id)s rasmiylashtirildi va to‘lovni kutmoqda."
+
+#: notifications/signals.py:45
+#, python-format
+msgid "Ваш заказ №%(id)s успешно оформлен!"
+msgstr "Buyurtmangiz №%(id)s muvaffaqiyatli yakunlandi!"
+
+#: notifications/signals.py:58 notifications/signals.py:65
+msgid "Статус заказа обновлён"
+msgstr "Buyurtma holati yangilandi"
+
+#: notifications/signals.py:59 notifications/signals.py:66
+#, python-format
+msgid "Ваш заказ №%(id)s: %(status)s"
+msgstr "Sizning buyurtmangiz №%(id)s: %(status)s"
+
+#: notifications/views.py:47
+msgid "Уведомление не найдено"
+msgstr "Bildirishnoma topilmadi"
+
+#: notifications/views.py:51
+msgid "Уведомление прочитано"
+msgstr "Bildirishnoma o‘qildi"
+
+#: notifications/views.py:91
+msgid "Шаблон не найден"
+msgstr "Shablon topilmadi"
+
+#: notifications/views.py:102
+msgid "Группа не найдена"
+msgstr "Guruh topilmadi"
+
+#: notifications/views.py:106
+msgid "Нет получателей для уведомления"
+msgstr "Bildirishnoma uchun qabul qiluvchilar yo‘q"
+
+#: orders/admin.py:13
+msgid "Статус оплаты"
+msgstr "To‘lov holati"
+
+#: orders/admin.py:74
+msgid "Сумма заказа"
+msgstr "Buyurtma summasi"
+
+#: orders/admin.py:79
+msgid "Оплата"
+msgstr "To‘lov"
+
+#: orders/admin.py:96
+msgid "Экспортировать в CSV"
+msgstr "CSV ga eksport"
+
+#: orders/models.py:45 orders/models.py:157 shop/models.py:187
+#: shop/models.py:263
+msgid "Количество"
+msgstr "Miqdor"
+
+#: orders/models.py:48
+msgid "Элемент корзины"
+msgstr "Savat elementi"
+
+#: orders/models.py:49
+msgid "Элементы корзины"
+msgstr "Savat elementlari"
+
+#: orders/models.py:73 shop/models.py:213
+msgid "В обработке"
+msgstr "Qayta ishlanmoqda"
+
+#: orders/models.py:74
+msgid "Оплачен"
+msgstr "To‘langan"
+
+#: orders/models.py:75
+msgid "Назначен курьер"
+msgstr "Kuryer tayinlangan"
+
+#: orders/models.py:76
+msgid "Доставляется"
+msgstr "Yetkazilmoqda"
+
+#: orders/models.py:77
+msgid "Доставлен"
+msgstr "Yetkazib berildi"
+
+#: orders/models.py:78 shop/models.py:216
+msgid "Отменён"
+msgstr "Bekor qilingan"
+
+#: orders/models.py:96 shop/models.py:114 shop/models.py:237
+msgid "Дата обновления"
+msgstr "Yangilangan sana"
+
+#: orders/models.py:98 orders/views.py:232
+msgid "Общая сумма"
+msgstr "Umumiy summa"
+
+#: orders/models.py:159 shop/models.py:268
+msgid "Цена за единицу"
+msgstr "Bir dona narxi"
+
+#: orders/models.py:163 shop/models.py:272
+msgid "Элемент заказа"
+msgstr "Buyurtma elementi"
+
+#: orders/models.py:164
+msgid "Элементы заказа"
+msgstr "Buyurtma elementlari"
+
+#: orders/models.py:185
+msgid "Старый статус"
+msgstr "Eski holat"
+
+#: orders/models.py:186
+msgid "Новый статус"
+msgstr "Yangi holat"
+
+#: orders/models.py:192
+msgid "Изменил"
+msgstr "O‘zgartirgan"
+
+#: orders/models.py:194
+msgid "Дата изменения"
+msgstr "O‘zgartirilgan sana"
+
+#: orders/models.py:197
+msgid "Лог изменения статуса заказа"
+msgstr "Buyurtma holati o‘zgarishi jurnali"
+
+#: orders/models.py:198
+msgid "Логи изменения статусов"
+msgstr "Holat o‘zgarishlari jurnallari"
+
+#: orders/signals.py:41
+#, python-brace-format
+msgid "Ваш заказ №{id} создан"
+msgstr "Buyurtmangiz №{id} yaratildi"
+
+#: orders/signals.py:42
+#, python-brace-format
+msgid "Спасибо за заказ! Статус: {status}"
+msgstr "Buyurtma uchun rahmat! Holat: {status}"
+
+#: orders/signals.py:44
+#, python-brace-format
+msgid "Статус заказа №{id} обновлён"
+msgstr "Buyurtma holati №{id} yangilandi"
+
+#: orders/signals.py:45
+#, python-brace-format
+msgid "Статус вашего заказа изменён на: {status}"
+msgstr "Buyurtmangiz holati o‘zgartirildi: {status}"
+
+#: orders/signals.py:59
+msgid "Обновление заказа"
+msgstr "Buyurtma yangilanishi"
+
+#: orders/signals.py:72
+msgid "Новый заказ"
+msgstr "Yangi buyurtma"
+
+#: orders/signals.py:73
+#, python-brace-format
+msgid "Заказ №{id} теперь {status}."
+msgstr "Buyurtma №{id} holati: {status}."
+
+#: orders/signals.py:81
+msgid "Спасибо за покупку! Специальная скидка для вас"
+msgstr "Xaridingiz uchun rahmat! Siz uchun maxsus chegirma"
+
+#: orders/signals.py:83
+#, python-brace-format
+msgid ""
+"Ваш заказ №{id} доставлен. Сделайте следующий заказ с 10% скидкой! Ваш "
+"промокод: NEXT10"
+msgstr ""
+"Buyurtmangiz №{id} yetkazildi. Keyingi buyurtmani 10% chegirma bilan "
+"bering! Sizning promo-kodingiz: NEXT10"
+
+#: orders/views.py:24 orders/views.py:156
+msgid "Заказ не найден"
+msgstr "Buyurtma topilmadi"
+
+#: orders/views.py:32
+msgid "Не указан курьер"
+msgstr "Kuryer ko‘rsatilmagan"
+
+#: orders/views.py:37
+msgid "Курьер не найден"
+msgstr "Kuryer topilmadi"
+
+#: orders/views.py:52
+msgid "Уведомление для курьеров"
+msgstr "Kuryerlarga bildirishnoma"
+
+#: orders/views.py:55
+msgid "Сообщение не указано"
+msgstr "Xabar ko‘rsatilmagan"
+
+#: orders/views.py:84 shop/views.py:53
+msgid "Количество товара обновлено в корзине"
+msgstr "Savatdagi mahsulot miqdori yangilandi"
+
+#: orders/views.py:114
+msgid "Только клиент может создавать заказ."
+msgstr "Faqat mijoz buyurtma yaratishi mumkin."
+
+#: orders/views.py:119
+msgid "Нельзя создать заказ: корзина пуста."
+msgstr "Buyurtma yaratilmaydi: savat bo‘sh."
+
+#: orders/views.py:163
+msgid "Некорректный статус заказа"
+msgstr "Noto‘g‘ri buyurtma holati"
+
+#: orders/views.py:179
+msgid "Нельзя возвращать статус назад"
+msgstr "Holatni orqaga qaytarib bo‘lmaydi"
+
+#: orders/views.py:232 users/templates/users/user_detail.html:61
+msgid "Дата"
+msgstr "Sana"
+
+#: shop/admin_views.py:19
+msgid "Импорт успешно выполнен"
+msgstr "Import muvaffaqiyatli bajarildi"
+
+#: shop/admin_views.py:21
+msgid "Ошибка при импорте"
+msgstr "Importda xatolik"
+
+#: shop/api_views.py:19
+msgid "Файл не найден."
+msgstr "Fayl topilmadi."
+
+#: shop/api_views.py:22
+msgid "Поддерживаются только Excel (.xlsx) файлы."
+msgstr "Faqat Excel (.xlsx) fayllari qo‘llab-quvvatlanadi."
+
+#: shop/api_views.py:44
+msgid "Без категории"
+msgstr "Kategoriyasiz"
+
+#: shop/forms.py:5
+msgid "Выберите Excel файл"
+msgstr "Excel faylini tanlang"
+
+#: shop/management/commands/import_products.py:10
+#: shop/templates/shop/import_products.html:7
+msgid "Импорт товаров из Excel"
+msgstr "Excel'dan mahsulot importi"
+
+#: shop/management/commands/import_products.py:13
+msgid "Путь к Excel-файлу"
+msgstr "Excel fayliga yo‘l"
+
+#: shop/management/commands/import_products.py:14
+msgid "Папка с изображениями внутри media"
+msgstr "Media ichidagi rasm papkasi"
+
+#: shop/management/commands/import_products.py:49
+msgid "Импорт завершен!"
+msgstr "Import yakunlandi!"
+
+#: shop/models.py:16
+msgid "Название категории"
+msgstr "Kategoriya nomi"
+
+#: shop/models.py:22 shop/models.py:66
+msgid "Слаг (URL)"
+msgstr "Slug (URL)"
+
+#: shop/models.py:27
+msgid "Описание категории"
+msgstr "Kategoriya tavsifi"
+
+#: shop/models.py:35 shop/models.py:56
+msgid "Категория"
+msgstr "Kategoriya"
+
+#: shop/models.py:60
+msgid "Название товара"
+msgstr "Mahsulot nomi"
+
+#: shop/models.py:71
+msgid "Артикул"
+msgstr "Artikul"
+
+#: shop/models.py:80
+msgid "Цена"
+msgstr "Narx"
+
+#: shop/models.py:87
+msgid "Цена со скидкой"
+msgstr "Chegirmali narx"
+
+#: shop/models.py:91
+msgid "Количество на складе"
+msgstr "Ombordagi miqdor"
+
+#: shop/models.py:97
+msgid "Изображение"
+msgstr "Rasm"
+
+#: shop/models.py:101 users/templates/users/user_detail.html:43
+msgid "Активен"
+msgstr "Faol"
+
+#: shop/models.py:105
+msgid "Популярный продукт"
+msgstr "Ommabop mahsulot"
+
+#: shop/models.py:148 shop/models.py:182 users/models.py:45
+msgid "Дата добавления"
+msgstr "Qo‘shilgan sana"
+
+#: shop/models.py:152 shop/models.py:153
+msgid "Избранное"
+msgstr "Sevimlilar"
+
+#: shop/models.py:203
+msgid "Новый"
+msgstr "Yangi"
+
+#: shop/models.py:205
+msgid "Отправлен"
+msgstr "Yuborilgan"
+
+#: shop/models.py:206
+msgid "Выполнен"
+msgstr "Bajarilgan"
+
+#: shop/models.py:212
+msgid "Новый"
+msgstr "Yangi"
+
+#: shop/models.py:214
+msgid "Отправлен"
+msgstr "Yuborilgan"
+
+#: shop/models.py:215
+msgid "Выполнен"
+msgstr "Bajarilgan"
+
+#: shop/models.py:216
+msgid "Отменён"
+msgstr "Bekor qilingan"
+
+#: shop/models.py:220 users/templates/users/user_detail.html:62
+msgid "Статус"
+msgstr "Holat"
+
+#: shop/models.py:228
+msgid "Дата обновления"
+msgstr "Yangilangan sana"
+
+#: shop/models.py:232 shop/models.py:245
+msgid "Заказ"
+msgstr "Buyurtma"
+
+#: shop/models.py:241
+msgid "Тип"
+msgstr "Turi"
+
+#: shop/models.py:254
+msgid "Количество"
+msgstr "Miqdor"
+
+#: shop/models.py:259
+msgid "Цена за единицу"
+msgstr "Bir dona narxi"
+
+#: shop/models.py:263
+msgid "Элемент заказа"
+msgstr "Buyurtma elementi"
+
+#: shop/models.py:264
+msgid "Элементы заказов"
+msgstr "Buyurtma elementlari"
+
+#: shop/models.py:272
+msgid "Элемент заказа"
+msgstr "Buyurtma elementi"
+
+#: shop/models.py:273
+msgid "Элементы заказов"
+msgstr "Buyurtma elementlari"
+
+#: shop/models.py:291
+msgid "Товар"
+msgstr "Mahsulot"
+
+#: shop/models.py:297
+msgid "Пользователь"
+msgstr "Foydalanuvchi"
+
+#: shop/models.py:301
+msgid "Оценка"
+msgstr "Baholash"
+
+#: shop/models.py:305 shop/models.py:313
+msgid "Отзыв"
+msgstr "Sharh"
+
+#: shop/models.py:309
+msgid "Дата создания"
+msgstr "Yaratilgan sana"
+
+#: shop/models.py:314
+msgid "Отзывы"
+msgstr "Sharhlar"
+
+#: shop/templates/shop/import_products.html:13
+msgid "Выберите Excel файл (.xlsx)"
+msgstr "Excel faylini tanlang (.xlsx)"
+
+#: shop/templates/shop/import_products.html:18
+msgid "Импортировать"
+msgstr "Import qilish"
+
+#: shop/views.py:31
+msgid "Этот товар уже в избранном"
+msgstr "Bu mahsulot allaqachon sevimlilar ro'yxatida"
+
+#: shop/views.py:61
+msgid "Количество должно быть >= 1"
+msgstr "Miqdor 1 yoki undan katta bo‘lishi kerak"
+
+#: shop/wagtail_hooks.py:11
+msgid "Импорт товаров"
+msgstr "Mahsulotlarni import qilish"
+
+#: users/admin.py:12
+msgid "Личная информация"
+msgstr "Shaxsiy ma'lumotlar"
+
+#: users/admin.py:13
+msgid "Права доступа"
+msgstr "Kirish huquqlari"
+
+#: users/admin.py:14
+msgid "Даты"
+msgstr "Sanalar"
+
+#: users/models.py:8
+msgid "Телефон"
+msgstr "Telefon"
+
+#: users/models.py:9
+msgid "Фото профиля"
+msgstr "Profil rasmi"
+
+#: users/models.py:10
+msgid "Адрес"
+msgstr "Manzil"
+
+#: users/models.py:43
+msgid "FCM токен"
+msgstr "FCM token"
+
+#: users/models.py:44
+msgid "Тип устройства"
+msgstr "Qurilma turi"
+
+#: users/models.py:48
+msgid "Устройство пользователя"
+msgstr "Foydalanuvchi qurilmasi"
+
+#: users/models.py:49
+msgid "Устройства пользователей"
+msgstr "Foydalanuvchi qurilmalari"
+
+#: users/serializers.py:20
+msgid "Пароли не совпадают"
+msgstr "Parollar mos kelmaydi"
+
+#: users/templates/users/all_users.html:8
+msgid "Все пользователи"
+msgstr "Barcha foydalanuvchilar"
+
+#: users/templates/users/all_users.html:65
+msgid "Поиск по имени, email, телефону..."
+msgstr "Ism, email yoki telefon bo‘yicha qidiruv..."
+
+#: users/templates/users/all_users.html:75
+msgid "Все роли"
+msgstr "Barcha rollar"
+
+#: users/templates/users/all_users.html:84
+msgid "Создать пользователя"
+msgstr "Foydalanuvchi yaratish"
+
+#: users/templates/users/all_users.html:95
+#: users/templates/users/partials/users_table.html:7
+#: users/templates/users/user_detail.html:21
+#: users/templates/users/user_form.html:16
+msgid "Имя пользователя"
+msgstr "Foydalanuvchi nomi"
+
+#: users/templates/users/all_users.html:97
+#: users/templates/users/partials/users_table.html:9
+#: users/templates/users/user_detail.html:28
+#: users/templates/users/user_form.html:23
+msgid "Имя"
+msgstr "Ism"
+
+#: users/templates/users/all_users.html:98
+#: users/templates/users/partials/users_table.html:10
+#: users/templates/users/user_detail.html:33
+#: users/templates/users/user_form.html:30
+msgid "Фамилия"
+msgstr "Familiya"
+
+#: users/templates/users/all_users.html:100
+#: users/templates/users/partials/users_table.html:12
+#: users/templates/users/user_detail.html:38
+msgid "Дата регистрации"
+msgstr "Ro‘yxatdan o‘tgan sana"
+
+#: users/templates/users/all_users.html:101
+msgid "Действия"
+msgstr "Harakatlar"
+
+#: users/templates/users/all_users.html:122
+msgid "Удалить пользователя?"
+msgstr "Foydalanuvchini o‘chirishni istaysizmi?"
+
+#: users/templates/users/all_users.html:124
+#: users/templates/users/partials/users_table.html:58
+#: users/templates/users/partials/users_table_rows.html:43
+#: users/templates/users/user_confirm_delete.html:10
+msgid "Удалить"
+msgstr "O‘chirish"
+
+#: users/templates/users/all_users.html:125
+#: users/templates/users/create_user.html:23
+#: users/templates/users/user_form.html:67
+msgid "Отмена"
+msgstr "Bekor qilish"
+
+#: users/templates/users/all_users.html:136
+msgid "Закрыть"
+msgstr "Yopish"
+
+#: users/templates/users/create_user.html:8
+msgid "Создать нового пользователя"
+msgstr "Yangi foydalanuvchi yaratish"
+
+#: users/templates/users/create_user.html:19
+msgid "Создать"
+msgstr "Yaratish"
+
+#: users/templates/users/partials/users_table.html:37
+#: users/templates/users/partials/users_table_rows.html:22
+#: users/templates/users/user_info_modal.html:33
+msgid "Администратор"
+msgstr "Administrator"
+
+#: users/templates/users/partials/users_table.html:39
+#: users/templates/users/partials/users_table_rows.html:24
+#: users/templates/users/user_detail.html:48
+msgid "Сотрудник"
+msgstr "Xodim"
+
+#: users/templates/users/partials/users_table.html:52
+#: users/templates/users/partials/users_table_rows.html:37
+msgid "Редактировать"
+msgstr "Tahrirlash"
+
+#: users/templates/users/partials/users_table.html:65
+msgid "Нет пользователей"
+msgstr "Foydalanuvchilar yo‘q"
+
+#: users/templates/users/partials/users_table_rows.html:50
+msgid "Пользователи не найдены"
+msgstr "Foydalanuvchilar topilmadi"
+
+#: users/templates/users/user_confirm_delete.html:5
+msgid "Вы уверены, что хотите удалить пользователя"
+msgstr "Foydalanuvchini o‘chirmoqchi ekaningizga ishonchingiz komilmi?"
+
+#: users/templates/users/user_detail.html:4
+#: users/templates/users/user_detail.html:8
+msgid "Профиль пользователя"
+msgstr "Foydalanuvchi profili"
+
+#: users/templates/users/user_detail.html:11
+msgid "← Назад к списку"
+msgstr "← Ro‘yxatga qaytish"
+
+#: users/templates/users/user_detail.html:54
+msgid "Информация по заказам"
+msgstr "Buyurtmalar haqida ma’lumot"
+
+#: users/templates/users/user_detail.html:60
+msgid "ID заказа"
+msgstr "Buyurtma ID"
+
+#: users/templates/users/user_detail.html:76
+msgid "У пользователя пока нет заказов."
+msgstr "Foydalanuvchida hali buyurtmalar yo‘q."
+
+#: users/templates/users/user_form.html:45
+msgid "Пароль"
+msgstr "Parol"
+
+#: users/templates/users/user_form.html:59
+msgid "Сотрудник (доступ в админку)"
+msgstr "Xodim (admin paneliga kirish huquqi)"
+
+#: users/templates/users/user_form.html:66
+msgid "Сохранить"
+msgstr "Saqlash"
+
+#: users/templates/users/user_info_modal.html:2
+msgid "Информация о пользователе"
+msgstr "Foydalanuvchi haqida ma’lumot"
+
+#: users/templates/users/user_info_modal.html:7
+msgid "Имя пользователя:"
+msgstr "Foydalanuvchi nomi:"
+
+#: users/templates/users/user_info_modal.html:12
+msgid "Имя:"
+msgstr "Ism:"
+
+#: users/templates/users/user_info_modal.html:17
+msgid "Фамилия:"
+msgstr "Familiya:"
+
+#: users/templates/users/user_info_modal.html:24
+msgid "Дата регистрации:"
+msgstr "Ro‘yxatga olingan sana:"
+
+#: users/templates/users/user_info_modal.html:31
+msgid "Роль:"
+msgstr "Rol:"
+
+#: users/templates/users/user_info_modal.html:43
+msgid "Активность курьера"
+msgstr "Kuryer faoliyati"
+
+#: users/templates/users/user_info_modal.html:46
+msgid "Завершённых доставок:"
+msgstr "Yakunlangan yetkazib berishlar:"
+
+#: users/templates/users/user_info_modal.html:51
+msgid "Активных заказов:"
+msgstr "Faol buyurtmalar:"
+
+#: users/templates/users/user_info_modal.html:56
+msgid "Последняя доставка:"
+msgstr "Oxirgi yetkazib berish:"
+
+#: users/templates/users/user_info_modal.html:60
+msgid "нет данных"
+msgstr "ma’lumot yo‘q"
+
+#: users/templates/users/user_info_modal.html:66
+msgid "Количество заказов:"
+msgstr "Buyurtmalar soni:"
+
+#: users/views.py:124
+msgid "Заполните все обязательные поля."
+msgstr "Majburiy maydonlarning barchasini to‘ldiring."
+
+#: users/views.py:130
+msgid "Пользователь с таким именем уже существует."
+msgstr "Bu nomdagi foydalanuvchi allaqachon mavjud."
+
+#: users/wagtail_hooks.py:26
+msgid "Пароль (только при создании / смене)"
+msgstr "Parol (faqat yaratish/ o‘zgartirish vaqtida)"
+
+#: users/wagtail_hooks.py:102 users/wagtail_hooks.py:127 users/wagtail_hooks.py:136
+msgid "Метод не разрешён"
+msgstr "Ushbu metodga ruxsat berilmagan"
+
+# ---- ДОПОЛНИТЕЛЬНЫЕ СТРОКИ, КОТОРЫХ НЕ БЫЛО В РУССКОМ ФАЙЛЕ ----
+# (эти строки были в uz.po, но отсутствовали в ru.po — теперь добавлены)
+
+msgid "Товары успешно импортированы!"
+msgstr "Mahsulotlar muvaffaqiyatli import qilindi!"
+
+msgid "Push Уведомления"
+msgstr "Push xabarnomalari"
+
+msgid "Выберите Файл"
+msgstr "Fayl tanlang"
+
+msgid "Файл не выбран"
+msgstr "Fayl tanlanmagan"
+
+msgid "Скидка"
+msgstr "Chegirma"
+
+msgid "Добавить"
+msgstr "Qo‘shish"
+
+msgid "Правка"
+msgstr "Tahrirlash"
+
+msgid "по умолчанию"
+msgstr "standart"
+
+msgid "сесси"
+msgstr "sessiya"
+
+msgid "Страницы"
+msgstr "Sahifalar"
+
+msgid "Поиск"
+msgstr "Qidiruv"

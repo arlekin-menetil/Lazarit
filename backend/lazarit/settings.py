@@ -184,6 +184,13 @@ WAGTAIL_I18N_ENABLED = True
 WAGTAIL_CONTENT_LANGUAGES = LANGUAGES
 WAGTAILADMIN_BASE_URL = "http://localhost:8000"
 WAGTAIL_SITE_NAME = "Lazarit"
+WAGTAILADMIN_LANGUAGES = [
+    {"code": "ru", "label": "Русский"},
+    {"code": "uz", "label": "O‘zbekcha"},
+    {"code": "en", "label": "English"},
+]
+
+
 
 # ======================
 # STATIC & MEDIA

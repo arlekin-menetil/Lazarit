@@ -1,3 +1,5 @@
+{% load i18n %}
+
 <div style="background:#f9fafb; padding:20px; border-radius:8px; color:#2f3e35;">
   <form id="userForm"
         method="post"
@@ -11,21 +13,21 @@
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
       <!-- Имя пользователя -->
       <div style="grid-column:1 / -1;">
-        <label style="font-weight:600;">{% trans "Имя пользователя" %}/label>
+        <label style="font-weight:600;">{% trans "Имя пользователя" %}</label>
         {{ form.username }}
         <div class="error-text" data-field="username" style="color:#d32f2f; font-size:13px;"></div>
       </div>
 
       <!-- Имя -->
       <div>
-        <label style="font-weight:600;">{% trans "Имя" %}/label>
+        <label style="font-weight:600;">{% trans "Имя" %}</label>
         {{ form.first_name }}
         <div class="error-text" data-field="first_name" style="color:#d32f2f; font-size:13px;"></div>
       </div>
 
       <!-- Фамилия -->
       <div>
-        <label style="font-weight:600;">{% trans "Фамилия" %}/label>
+        <label style="font-weight:600;">{% trans "Фамилия" %}</label>
         {{ form.last_name }}
         <div class="error-text" data-field="last_name" style="color:#d32f2f; font-size:13px;"></div>
       </div>
@@ -40,7 +42,7 @@
       {% if form_mode == "add" %}
       <!-- Пароль (только при добавлении) -->
       <div style="grid-column:1 / -1;">
-        <label style="font-weight:600;">{% trans "Пароль" %}/label>
+        <label style="font-weight:600;">{% trans "Пароль" %}</label>
         {{ form.password }}
         <div class="error-text" data-field="password" style="color:#d32f2f; font-size:13px;"></div>
       </div>
@@ -50,19 +52,19 @@
       <div style="display:flex; align-items:center; justify-content:space-between; grid-column:1 / -1;">
         <div style="display:flex; align-items:center; gap:8px;">
           {{ form.is_courier }}
-          <label style="margin:0; font-weight:600;">{% trans "Курьер" %}/label>
+          <label style="margin:0; font-weight:600;">{% trans "Курьер" %}</label>
         </div>
         <div style="display:flex; align-items:center; gap:8px;">
           {{ form.is_staff }}
-          <label style="margin:0; font-weight:600;">{% trans "Сотрудник (доступ в админку)" %}/label>
+          <label style="margin:0; font-weight:600;">{% trans "Сотрудник (доступ в админку)" %}</label>
         </div>
       </div>
     </div>
 
     <!-- Кнопки -->
     <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:24px;">
-      <button type="submit" class="button button-primary">{% trans "Сохранить" %}/button>
-      <button type="button" id="cancelModal" class="button">{% trans "Отмена" %}/button>
+      <button type="submit" class="button button-primary">{% trans "Сохранить" %}</button>
+      <button type="button" id="cancelModal" class="button">{% trans "Отмена" %}</button>
     </div>
   </form>
 </div>
@@ -77,10 +79,13 @@
     const value = `; ${document.cookie}`;
     const parts = value.split(`; ${name}=`);
     if (parts.length === 2) return decodeURIComponent(parts.pop().split(';').shift());
+    return null;
   };
   const CSRF = getCookie('csrftoken');
 
-  if (cancelBtn) cancelBtn.addEventListener('click', () => modal.style.display = 'none');
+  if (cancelBtn) cancelBtn.addEventListener('click', () => {
+    if (modal) modal.style.display = 'none';
+  });
 
   // Очистка ошибок
   function clearErrors() {
@@ -92,7 +97,7 @@
     clearErrors();
     for (const [field, msgs] of Object.entries(errors)) {
       const el = document.querySelector(`.error-text[data-field="${field}"]`);
-      if (el) el.textContent = msgs.join(', ');
+      if (el) el.textContent = Array.isArray(msgs) ? msgs.join(', ') : String(msgs);
     }
   }
 
@@ -105,19 +110,6 @@
     }
   }
 
-  // Повторная загрузка формы (для редактирования после сохранения)
-  async function reloadUserForm(url) {
-    try {
-      const res = await fetch(url);
-      const html = await res.text();
-      const modalBody = document.getElementById('modalBody');
-      modalBody.innerHTML = html;
-    } catch (err) {
-      console.error('Ошибка перезагрузки формы:', err);
-    }
-  }
-
-  // Основная логика отправки формы
   if (form) {
     form.addEventListener('submit', async e => {
       e.preventDefault();
@@ -136,17 +128,29 @@
           body: formData
         });
 
-        const data = await res.json();
+        const text = await res.text();
 
-        if (data.success) {
-          modal.style.display = 'none';
-          refreshUserTable();
-        } else {
-          showErrors(data.errors || {});
+        try {
+          const data = JSON.parse(text);
+          if (data.success) {
+            if (modal) modal.style.display = 'none';
+            refreshUserTable();
+          } else {
+            if (data.errors) {
+              showErrors(data.errors);
+            } else {
+              alert('Ошибка: ' + (data.error || JSON.stringify(data)));
+            }
+          }
+        } catch (err) {
+          console.error('Server returned non-JSON:', text);
+          const modalBody = document.getElementById('modalBody');
+          if (modalBody) modalBody.innerHTML = text;
+          else alert('Сервер вернул HTML (см. консоль).');
         }
       } catch (err) {
         console.error('Ошибка при сохранении пользователя:', err);
-        alert('Ошибка при сохранении пользователя.');
+        alert('Ошибка при сохранении пользователя. Смотри консоль.');
       }
     });
   }

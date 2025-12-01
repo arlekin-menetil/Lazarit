@@ -1,18 +1,23 @@
 {% extends "wagtailadmin/base.html" %}
-{% load static wagtailadmin_tags %}
+{% load i18n static wagtailadmin_tags %}
 
 {% block content %}
 <div class="nice-padding">
-  <h1>{% trans "Импорт товаров из Excel" %}/h1>
+
+  <h1>{% trans "Импорт товаров из Excel" %}</h1>
+
   <form method="post" enctype="multipart/form-data">
     {% csrf_token %}
+
     <div style="margin-bottom: 20px;" class="field">
-      <label for="file">{% trans "Выберите Excel файл (.xlsx)" %}/label><br>
-      <input  type="file" name="file" accept=".xlsx" required>
+      <label for="file">{% trans "Выберите Excel файл (.xlsx)" %}</label><br>
+      <input type="file" name="file" id="file" accept=".xlsx" required>
     </div>
+
     <button type="submit" class="button button-longrunning button-primary">
-      Импортировать
+      {% trans "Импортировать" %}
     </button>
   </form>
+
 </div>
 {% endblock %}

@@ -1,3 +1,4 @@
+# lazarit/urls.py
 from django.utils.translation import gettext_lazy as _
 from django.conf import settings
 from django.conf.urls.static import static
@@ -26,24 +27,31 @@ api_urlpatterns = [
 ]
 
 # ===============================
-# 🌍 I18N + ADMIN + WAGTAIL
+# ⚙️ Админка (вне i18n) — важно!
+# ===============================
+admin_urlpatterns = [
+    path("django-admin/", admin.site.urls),           # стандартная админка Django
+    path("admin/", include(wagtailadmin_urls)),       # Wagtail admin (вне i18n!)
+    path("documents/", include(wagtaildocs_urls)),    # Документы Wagtail (вне i18n)
+]
+
+# ===============================
+# 🌍 I18N для публичной части сайта
 # ===============================
 i18n_urlpatterns = i18n_patterns(
     path("i18n/", include("django.conf.urls.i18n")),  # смена языка
-    path("django-admin/", admin.site.urls),           # стандартная админка Django
-    path("admin/", include(wagtailadmin_urls)),       # Wagtail admin
-    path("documents/", include(wagtaildocs_urls)),    # Документы Wagtail
-    path("", include(wagtail_urls)),                  # CMS страницы
-    prefix_default_language=True,                    # ❗️ключевой момент
+    # публичные (локализованные) маршруты
+    path("", include(wagtail_urls)),                  # CMS страницы (локализованы)
+    prefix_default_language=True,
 )
 
 # ===============================
-# ⚙️ Объединяем
+# 🧩 Собираем все urlpatterns
 # ===============================
-urlpatterns = api_urlpatterns + i18n_urlpatterns
+urlpatterns = api_urlpatterns + admin_urlpatterns + i18n_urlpatterns
 
 # ===============================
-# 🧱 Static / Media
+# 🧱 Static / Media (только в DEBUG)
 # ===============================
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

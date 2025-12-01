@@ -1,5 +1,12 @@
 <form method="post">
     {% csrf_token %}
-    <p>{% trans "Вы уверены, что хотите удалить пользователя" %}strong>{{ user_obj.username }}</strong>?</p>
-    <button type="submit" class="button button-danger">{% trans "Удалить" %}/button>
+    
+    <p>
+        {% trans "Вы уверены, что хотите удалить пользователя" %} 
+        <strong>{{ user_obj.username }}</strong>?
+    </p>
+
+    <button type="submit" class="button button-danger">
+        {% trans "Удалить" %}
+    </button>
 </form>

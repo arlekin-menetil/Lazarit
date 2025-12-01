@@ -1,3 +1,4 @@
+#shop/wagtail_hooks.py
 from wagtail import hooks
 from wagtail.admin.menu import MenuItem
 from django.urls import reverse

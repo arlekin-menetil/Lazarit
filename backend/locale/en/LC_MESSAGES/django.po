@@ -1,0 +1,1024 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-27 23:11+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: chat/models.py:10
+msgid "Название комнаты"
+msgstr "Room name"
+
+#: chat/models.py:11 marketing/models.py:71 orders/models.py:17
+#: orders/models.py:95
+msgid "Дата создания"
+msgstr "Creation date"
+
+#: chat/models.py:14
+msgid "Чат-комната"
+msgstr "Chat room"
+
+#: chat/models.py:15
+msgid "Чат-комнаты"
+msgstr "Chat rooms"
+
+#: chat/models.py:26 orders/admin.py:65 orders/models.py:85
+#: orders/views.py:232 payme_integration/admin.py:11
+msgid "Клиент"
+msgstr "Client"
+
+#: chat/models.py:27 orders/models.py:93 users/models.py:7
+#: users/templates/users/all_users.html:77
+#: users/templates/users/user_form.html:53
+msgid "Курьер"
+msgstr "Courier"
+
+#: chat/models.py:28
+msgid "Техподдержка"
+msgstr "Support"
+
+#: chat/models.py:29 users/templates/users/all_users.html:78
+msgid "Админ"
+msgstr "Admin"
+
+#: chat/models.py:32 chat/models.py:50
+msgid "Комната"
+msgstr "Room"
+
+#: chat/models.py:33 marketing/models.py:90 orders/models.py:15
+#: users/models.py:13 users/models.py:41
+#: users/templates/users/all_users.html:76
+msgid "Пользователь"
+msgstr "User"
+
+#: chat/models.py:34 users/templates/users/all_users.html:99
+#: users/templates/users/partials/users_table.html:9
+msgid "Роль"
+msgstr "Role"
+
+#: chat/models.py:35
+msgid "Дата присоединения"
+msgstr "Join date"
+
+#: chat/models.py:39
+msgid "Участник чата"
+msgstr "Chat participant"
+
+#: chat/models.py:40
+msgid "Участники чатов"
+msgstr "Chat participants"
+
+#: chat/models.py:51
+msgid "Отправитель"
+msgstr "Sender"
+
+#: chat/models.py:52 chat/models.py:57
+msgid "Сообщение"
+msgstr "Message"
+
+#: chat/models.py:53
+msgid "Файл"
+msgstr "File"
+
+#: chat/models.py:54
+msgid "Время отправки"
+msgstr "Send time"
+
+#: chat/models.py:58 lazarit/wagtail_admins.py:166
+msgid "Сообщения"
+msgstr "Messages"
+
+#: chat/views.py:41
+msgid "Новое сообщение"
+msgstr "New message"
+
+#: core/management/commands/update_translations.py:9
+msgid "Автоматически обновляет все переводы (makemessages + compilemessages)"
+msgstr ""
+"Automatically updates all translations (makemessages + compilemessages)"
+
+#: lazarit/settings.py:167
+msgid "Русский"
+msgstr "Russian"
+
+#: lazarit/settings.py:168
+msgid "O‘zbekcha"
+msgstr "Uzbek"
+
+#: lazarit/settings.py:169
+msgid "English"
+msgstr "English"
+
+#: lazarit/wagtail_admins.py:34 shop/models.py:56
+msgid "Товары"
+msgstr "Products"
+
+#: lazarit/wagtail_admins.py:80
+msgid "Товары успешно импортированы!"
+msgstr "Products imported successfully!"
+
+#: lazarit/wagtail_admins.py:93 shop/models.py:20
+msgid "Категории"
+msgstr "Categories"
+
+#: lazarit/wagtail_admins.py:101 orders/models.py:20 orders/models.py:37
+#: shop/models.py:95 shop/models.py:96
+msgid "Корзина"
+msgstr "Cart"
+
+#: lazarit/wagtail_admins.py:109 orders/models.py:106 shop/models.py:132
+msgid "Заказы"
+msgstr "Orders"
+
+#: lazarit/wagtail_admins.py:118 shop/models.py:147
+msgid "Элементы заказов"
+msgstr "Order items"
+
+#: lazarit/wagtail_admins.py:126 orders/models.py:21
+msgid "Корзины"
+msgstr "Carts"
+
+#: lazarit/wagtail_admins.py:132
+msgid "Товары в корзинах"
+msgstr "Products in carts"
+
+#: lazarit/wagtail_admins.py:138
+msgid "Логи статусов заказов"
+msgstr "Order status logs"
+
+#: lazarit/wagtail_admins.py:150 lazarit/wagtail_admins.py:267
+msgid "Чаты"
+msgstr "Chats"
+
+#: lazarit/wagtail_admins.py:158
+msgid "Участники чата"
+msgstr "Chat participants"
+
+#: lazarit/wagtail_admins.py:177 marketing/models.py:20
+msgid "Кампании"
+msgstr "Campaigns"
+
+#: lazarit/wagtail_admins.py:186 marketing/models.py:16 marketing/models.py:37
+msgid "Сегменты"
+msgstr "Segments"
+
+#: lazarit/wagtail_admins.py:194 marketing/models.py:75
+msgid "Шаблоны сообщений"
+msgstr "Message templates"
+
+#: lazarit/wagtail_admins.py:203 marketing/models.py:98
+msgid "Логи кампаний"
+msgstr "Campaign logs"
+
+#: lazarit/wagtail_admins.py:212 marketing/models.py:119
+msgid "Промокоды"
+msgstr "Promo codes"
+
+#: lazarit/wagtail_admins.py:222
+msgid "Группы пользователей"
+msgstr "User groups"
+
+#: lazarit/wagtail_admins.py:228 lazarit/wagtail_admins.py:285
+msgid "Уведомления"
+msgstr "Notifications"
+
+#: lazarit/wagtail_admins.py:236
+msgid "Подписки"
+msgstr "Subscriptions"
+
+#: lazarit/wagtail_admins.py:244
+msgid "Шаблоны уведомлений"
+msgstr "Notification templates"
+
+#: lazarit/wagtail_admins.py:254
+msgid "Магазин и заказы"
+msgstr "Store and orders"
+
+#: lazarit/wagtail_admins.py:274
+msgid "Маркетинг"
+msgstr "Marketing"
+
+#: marketing/models.py:10 marketing/models.py:28
+msgid "Название"
+msgstr "Name"
+
+#: marketing/models.py:11
+msgid "Описание"
+msgstr "Description"
+
+#: marketing/models.py:12
+msgid "Дата начала"
+msgstr "Start date"
+
+#: marketing/models.py:13
+msgid "Дата окончания"
+msgstr "End date"
+
+#: marketing/models.py:14
+msgid "Активна"
+msgstr "Active"
+
+#: marketing/models.py:19 marketing/models.py:67 marketing/models.py:89
+#: marketing/models.py:115
+msgid "Кампания"
+msgstr "Campaign"
+
+#: marketing/models.py:29 users/models.py:14 users/wagtail_hooks.py:185
+msgid "Пользователи"
+msgstr "Users"
+
+#: marketing/models.py:31
+msgid "Минимальное число заказов"
+msgstr "Minimum number of orders"
+
+#: marketing/models.py:32
+msgid "Дата регистрации после"
+msgstr "Registration date after"
+
+#: marketing/models.py:33
+msgid "Активен последние X дней"
+msgstr "Active in the last X days"
+
+#: marketing/models.py:36
+msgid "Сегмент"
+msgstr "Segment"
+
+#: marketing/models.py:63 marketing/models.py:84
+msgid "Email"
+msgstr "Email"
+
+#: marketing/models.py:64 marketing/models.py:85
+msgid "Push Notification"
+msgstr "Push Notification"
+
+#: marketing/models.py:65 marketing/models.py:86
+msgid "SMS"
+msgstr "SMS"
+
+#: marketing/models.py:68
+msgid "Заголовок"
+msgstr "Title"
+
+#: marketing/models.py:69
+msgid "Текст сообщения"
+msgstr "Message text"
+
+#: marketing/models.py:70
+msgid "Тип"
+msgstr "Type"
+
+#: marketing/models.py:74
+msgid "Шаблон сообщения"
+msgstr "Message template"
+
+#: marketing/models.py:91
+msgid "Тип сообщения"
+msgstr "Message type"
+
+#: marketing/models.py:92 orders/models.py:101 orders/views.py:232
+#: users/templates/users/user_detail.html:29
+msgid "Статус"
+msgstr "Status"
+
+#: marketing/models.py:93
+msgid "Дата отправки"
+msgstr "Send date"
+
+#: marketing/models.py:94
+msgid "Сообщение об ошибке"
+msgstr "Error message"
+
+#: marketing/models.py:97
+msgid "Лог кампании"
+msgstr "Campaign log"
+
+#: marketing/models.py:106
+msgid "Код"
+msgstr "Code"
+
+#: marketing/models.py:107
+msgid "Скидка в процентах"
+msgstr "Discount percentage"
+
+#: marketing/models.py:109
+msgid "Фиксированная скидка в валюте"
+msgstr "Fixed discount in currency"
+
+#: marketing/models.py:110
+msgid "Действует с"
+msgstr "Valid from"
+
+#: marketing/models.py:111
+msgid "Действует до"
+msgstr "Valid until"
+
+#: marketing/models.py:112
+msgid "Сколько раз можно использовать"
+msgstr "How many times can be used"
+
+#: marketing/models.py:113
+msgid "Использовано"
+msgstr "Used"
+
+#: marketing/models.py:118
+msgid "Промокод"
+msgstr "Promo code"
+
+#: marketing/views.py:37
+msgid "Кампания запущена"
+msgstr "Campaign launched"
+
+#: notifications/models.py:31
+msgid "Без названия"
+msgstr "Untitled"
+
+#: notifications/models.py:58 notifications/models.py:113
+msgid "Акция"
+msgstr "Promotion"
+
+#: notifications/models.py:59 notifications/models.py:114 orders/models.py:105
+#: orders/models.py:149 orders/models.py:183 shop/models.py:131
+msgid "Заказ"
+msgstr "Order"
+
+#: notifications/models.py:60 notifications/models.py:115
+msgid "Системное"
+msgstr "System"
+
+#: notifications/models.py:135
+msgid "Все"
+msgstr "All"
+
+#: notifications/signals.py:19 notifications/signals.py:25
+#, python-format
+msgid "%(name)s снова в наличии!"
+msgstr "%(name)s is back in stock!"
+
+#: notifications/signals.py:20
+#, python-format
+msgid "Товар %(name)s доступен для заказа."
+msgstr "Product %(name)s is available for order."
+
+#: notifications/signals.py:26
+msgid "Вы можете заказать товар прямо сейчас."
+msgstr "You can order the product right now."
+
+#: notifications/signals.py:38 notifications/signals.py:44
+msgid "Заказ создан"
+msgstr "Order created"
+
+#: notifications/signals.py:39
+#, python-format
+msgid "Ваш заказ №%(id)s оформлен и ожидает оплаты."
+msgstr "Your order №%(id)s has been placed and is awaiting payment."
+
+#: notifications/signals.py:45
+#, python-format
+msgid "Ваш заказ №%(id)s успешно оформлен!"
+msgstr "Your order №%(id)s has been successfully placed!"
+
+#: notifications/signals.py:58 notifications/signals.py:65
+msgid "Статус заказа обновлён"
+msgstr "Order status updated"
+
+#: notifications/signals.py:59 notifications/signals.py:66
+#, python-format
+msgid "Ваш заказ №%(id)s: %(status)s"
+msgstr "Your order №%(id)s: %(status)s"
+
+#: notifications/views.py:47
+msgid "Уведомление не найдено"
+msgstr "Notification not found"
+
+#: notifications/views.py:51
+msgid "Уведомление прочитано"
+msgstr "Notification read"
+
+#: notifications/views.py:91
+msgid "Шаблон не найден"
+msgstr "Template not found"
+
+#: notifications/views.py:102
+msgid "Группа не найдена"
+msgstr "Group not found"
+
+#: notifications/views.py:106
+msgid "Нет получателей для уведомления"
+msgstr "No recipients for notification"
+
+#: orders/admin.py:13
+msgid "Статус оплаты"
+msgstr "Payment status"
+
+#: orders/admin.py:74
+msgid "Сумма заказа"
+msgstr "Order amount"
+
+#: orders/admin.py:79
+msgid "Оплата"
+msgstr "Payment"
+
+#: orders/admin.py:96
+msgid "Экспортировать в CSV"
+msgstr "Export to CSV"
+
+#: orders/models.py:43 orders/models.py:155 shop/models.py:55
+msgid "Товар"
+msgstr "Product"
+
+#: orders/models.py:45 orders/models.py:157
+msgid "Количество"
+msgstr "Quantity"
+
+#: orders/models.py:48
+msgid "Элемент корзины"
+msgstr "Cart item"
+
+#: orders/models.py:49
+msgid "Элементы корзины"
+msgstr "Cart items"
+
+#: orders/models.py:73 shop/models.py:115
+msgid "В обработке"
+msgstr "In progress"
+
+#: orders/models.py:74
+msgid "Оплачен"
+msgstr "Paid"
+
+#: orders/models.py:75
+msgid "Назначен курьер"
+msgstr "Courier assigned"
+
+#: orders/models.py:76
+msgid "Доставляется"
+msgstr "In delivery"
+
+#: orders/models.py:77
+msgid "Доставлен"
+msgstr "Delivered"
+
+#: orders/models.py:78 shop/models.py:118
+msgid "Отменён"
+msgstr "Cancelled"
+
+#: orders/models.py:96
+msgid "Дата обновления"
+msgstr "Update date"
+
+#: orders/models.py:98 orders/views.py:232
+msgid "Общая сумма"
+msgstr "Total amount"
+
+#: orders/models.py:159
+msgid "Цена за единицу"
+msgstr "Price per unit"
+
+#: orders/models.py:163 shop/models.py:146
+msgid "Элемент заказа"
+msgstr "Order item"
+
+#: orders/models.py:164
+msgid "Элементы заказа"
+msgstr "Order items"
+
+#: orders/models.py:185
+msgid "Старый статус"
+msgstr "Old status"
+
+#: orders/models.py:186
+msgid "Новый статус"
+msgstr "New status"
+
+#: orders/models.py:192
+msgid "Изменил"
+msgstr "Modified by"
+
+#: orders/models.py:194
+msgid "Дата изменения"
+msgstr "Modification date"
+
+#: orders/models.py:197
+msgid "Лог изменения статуса заказа"
+msgstr "Order status change log"
+
+#: orders/models.py:198
+msgid "Логи изменения статусов"
+msgstr "Status change logs"
+
+#: orders/signals.py:41
+#, python-brace-format
+msgid "Ваш заказ №{id} создан"
+msgstr "Your order №{id} has been created"
+
+#: orders/signals.py:42
+#, python-brace-format
+msgid "Спасибо за заказ! Статус: {status}"
+msgstr "Thank you for your order! Status: {status}"
+
+#: orders/signals.py:44
+#, python-brace-format
+msgid "Статус заказа №{id} обновлён"
+msgstr "Order status №{id} updated"
+
+#: orders/signals.py:45
+#, python-brace-format
+msgid "Статус вашего заказа изменён на: {status}"
+msgstr "Your order status has been changed to: {status}"
+
+#: orders/signals.py:59
+msgid "Обновление заказа"
+msgstr "Order update"
+
+#: orders/signals.py:72
+msgid "Новый заказ"
+msgstr "New order"
+
+#: orders/signals.py:73
+#, python-brace-format
+msgid "Заказ №{id} теперь {status}."
+msgstr "Order №{id} is now {status}."
+
+#: orders/signals.py:81
+msgid "Спасибо за покупку! Специальная скидка для вас"
+msgstr "Thank you for your purchase! Special discount for you"
+
+#: orders/signals.py:83
+#, python-brace-format
+msgid ""
+"Ваш заказ №{id} доставлен. Сделайте следующий заказ с 10% скидкой! Ваш "
+"промокод: NEXT10"
+msgstr ""
+"Your order №{id} has been delivered. Make your next order with a 10% "
+"discount! Your promo code: NEXT10"
+
+#: orders/views.py:24 orders/views.py:156
+msgid "Заказ не найден"
+msgstr "Order not found"
+
+#: orders/views.py:32
+msgid "Не указан курьер"
+msgstr "Courier not specified"
+
+#: orders/views.py:37
+msgid "Курьер не найден"
+msgstr "Courier not found"
+
+#: orders/views.py:52
+msgid "Уведомление для курьеров"
+msgstr "Notification for couriers"
+
+#: orders/views.py:55
+msgid "Сообщение не указано"
+msgstr "Message not specified"
+
+#: orders/views.py:84 shop/views.py:53
+msgid "Количество товара обновлено в корзине"
+msgstr "Product quantity updated in the cart"
+
+#: orders/views.py:114
+msgid "Только клиент может создавать заказ."
+msgstr "Only the client can create an order."
+
+#: orders/views.py:119
+msgid "Нельзя создать заказ: корзина пуста."
+msgstr "Cannot create order: cart is empty."
+
+#: orders/views.py:163
+msgid "Некорректный статус заказа"
+msgstr "Invalid order status"
+
+#: orders/views.py:179
+msgid "Нельзя возвращать статус назад"
+msgstr "Cannot revert status"
+
+#: orders/views.py:232 users/templates/users/user_detail.html:29
+msgid "Дата"
+msgstr "Date"
+
+#: shop/admin_views.py:19
+msgid "Импорт успешно выполнен"
+msgstr "Import successful"
+
+#: shop/admin_views.py:21
+msgid "Ошибка при импорте"
+msgstr "Import error"
+
+#: shop/api_views.py:19
+msgid "Файл не найден."
+msgstr "File not found."
+
+#: shop/api_views.py:22
+msgid "Поддерживаются только Excel (.xlsx) файлы."
+msgstr "Only Excel (.xlsx) files are supported."
+
+#: shop/api_views.py:44
+msgid "Без категории"
+msgstr "No category"
+
+#: shop/forms.py:5
+msgid "Выберите Excel файл"
+msgstr "Select Excel file"
+
+#: shop/management/commands/import_products.py:10
+#: shop/templates/shop/import_products.html:6
+msgid "Импорт товаров из Excel"
+msgstr "Import products from Excel"
+
+#: shop/management/commands/import_products.py:13
+msgid "Путь к Excel-файлу"
+msgstr "Path to Excel file"
+
+#: shop/management/commands/import_products.py:14
+msgid "Папка с изображениями внутри media"
+msgstr "Folder with images inside media"
+
+#: shop/management/commands/import_products.py:49
+msgid "Импорт завершен!"
+msgstr "Import completed!"
+
+#: shop/models.py:19
+msgid "Категория"
+msgstr "Category"
+
+#: shop/models.py:43
+msgid "Артикул"
+msgstr "SKU"
+
+#: shop/models.py:50
+msgid "Популярный продукт"
+msgstr "Popular product"
+
+#: shop/models.py:77 shop/models.py:78
+msgid "Избранное"
+msgstr "Favorites"
+
+#: shop/models.py:114
+msgid "Новый"
+msgstr "New"
+
+#: shop/models.py:116
+msgid "Отправлен"
+msgstr "Sent"
+
+#: shop/models.py:117
+msgid "Выполнен"
+msgstr "Completed"
+
+#: shop/templates/shop/import_products.html:10
+msgid "Выберите Excel файл (.xlsx)"
+msgstr "Select Excel file (.xlsx)"
+
+#: shop/views.py:31
+msgid "Этот товар уже в избранном"
+msgstr "This product is already in favorites"
+
+#: shop/views.py:61
+msgid "Количество должно быть >= 1"
+msgstr "Quantity must be >= 1"
+
+#: shop/wagtail_hooks.py:11
+msgid "Импорт товаров"
+msgstr "Import products"
+
+#: users/admin.py:12
+msgid "Личная информация"
+msgstr "Personal information"
+
+#: users/admin.py:13
+msgid "Права доступа"
+msgstr "Access rights"
+
+#: users/admin.py:14
+msgid "Даты"
+msgstr "Dates"
+
+#: users/models.py:8
+msgid "Телефон"
+msgstr "Phone"
+
+#: users/models.py:9
+msgid "Фото профиля"
+msgstr "Profile photo"
+
+#: users/models.py:10
+msgid "Адрес"
+msgstr "Address"
+
+#: users/models.py:43
+msgid "FCM токен"
+msgstr "FCM token"
+
+#: users/models.py:44
+msgid "Тип устройства"
+msgstr "Device type"
+
+#: users/models.py:45
+msgid "Дата добавления"
+msgstr "Date added"
+
+#: users/models.py:48
+msgid "Устройство пользователя"
+msgstr "User device"
+
+#: users/models.py:49
+msgid "Устройства пользователей"
+msgstr "User devices"
+
+#: users/serializers.py:20
+msgid "Пароли не совпадают"
+msgstr "Passwords do not match"
+
+#: users/templates/users/all_users.html:8
+msgid "Все пользователи"
+msgstr "All users"
+
+#: users/templates/users/all_users.html:75
+msgid "Все роли"
+msgstr "All roles"
+
+#: users/templates/users/all_users.html:95
+#: users/templates/users/partials/users_table.html:5
+#: users/templates/users/user_detail.html:15
+#: users/templates/users/user_form.html:14
+msgid "Имя пользователя"
+msgstr "Username"
+
+#: users/templates/users/all_users.html:97
+#: users/templates/users/partials/users_table.html:7
+#: users/templates/users/user_detail.html:17
+#: users/templates/users/user_form.html:21
+msgid "Имя"
+msgstr "First name"
+
+#: users/templates/users/all_users.html:98
+#: users/templates/users/partials/users_table.html:8
+#: users/templates/users/user_detail.html:18
+#: users/templates/users/user_form.html:28
+msgid "Фамилия"
+msgstr "Last name"
+
+#: users/templates/users/all_users.html:100
+#: users/templates/users/partials/users_table.html:10
+#: users/templates/users/user_detail.html:19
+msgid "Дата регистрации"
+msgstr "Registration date"
+
+#: users/templates/users/all_users.html:101
+msgid "Действия"
+msgstr "Actions"
+
+#: users/templates/users/all_users.html:122
+msgid "Удалить пользователя?"
+msgstr "Delete user?"
+
+#: users/templates/users/all_users.html:124
+#: users/templates/users/user_confirm_delete.html:4
+msgid "Удалить"
+msgstr "Delete"
+
+#: users/templates/users/all_users.html:125
+#: users/templates/users/create_user.html:17
+#: users/templates/users/user_form.html:65
+msgid "Отмена"
+msgstr "Cancel"
+
+#: users/templates/users/all_users.html:136
+msgid "Закрыть"
+msgstr "Close"
+
+#: users/templates/users/create_user.html:7
+msgid "Создать нового пользователя"
+msgstr "Create new user"
+
+#: users/templates/users/create_user.html:16
+msgid "Создать"
+msgstr "Create"
+
+#: users/templates/users/partials/users_table.html:24
+msgid "Подробнее"
+msgstr "More details"
+
+#: users/templates/users/partials/users_table.html:27
+msgid "Нет пользователей"
+msgstr "No users"
+
+#: users/templates/users/partials/users_table_rows.html:46
+msgid "Пользователи не найдены"
+msgstr "Users not found"
+
+#: users/templates/users/user_confirm_delete.html:3
+msgid "Вы уверены, что хотите удалить пользователя"
+msgstr "Are you sure you want to delete the user"
+
+#: users/templates/users/user_detail.html:8
+msgid "← Назад к списку"
+msgstr "← Back to list"
+
+#: users/templates/users/user_detail.html:20
+msgid "Активен"
+msgstr "Active"
+
+#: users/templates/users/user_detail.html:21
+msgid "Сотрудник"
+msgstr "Employee"
+
+#: users/templates/users/user_detail.html:25
+msgid "Информация по заказам"
+msgstr "Order information"
+
+#: users/templates/users/user_detail.html:29
+msgid "ID заказа"
+msgstr "Order ID"
+
+#: users/templates/users/user_detail.html:42
+msgid "У пользователя пока нет заказов."
+msgstr "User has no orders yet."
+
+#: users/templates/users/user_form.html:43
+msgid "Пароль"
+msgstr "Password"
+
+#: users/templates/users/user_form.html:57
+msgid "Сотрудник (доступ в админку)"
+msgstr "Employee (admin access)"
+
+#: users/templates/users/user_form.html:64
+msgid "Сохранить"
+msgstr "Save"
+
+#: users/templates/users/user_info_modal.html:2
+msgid "Информация о пользователе"
+msgstr "User Information"
+
+#: users/templates/users/user_info_modal.html:5
+msgid "Имя пользователя:"
+msgstr "Username:"
+
+#: users/templates/users/user_info_modal.html:6
+msgid "Имя:"
+msgstr "First Name:"
+
+#: users/templates/users/user_info_modal.html:7
+msgid "Фамилия:"
+msgstr "Last Name:"
+
+#: users/templates/users/user_info_modal.html:9
+msgid "Дата регистрации:"
+msgstr "Registration Date:"
+
+#: users/templates/users/user_info_modal.html:13
+msgid "Роль:"
+msgstr "Role:"
+
+#: users/templates/users/user_info_modal.html:21
+msgid "Активность курьера"
+msgstr "Courier Activity"
+
+#: users/templates/users/user_info_modal.html:22
+msgid "Завершённых доставок:"
+msgstr "Completed Deliveries:"
+
+#: users/templates/users/user_info_modal.html:23
+msgid "Активных заказов:"
+msgstr "Active Orders:"
+
+#: users/templates/users/user_info_modal.html:24
+msgid "Последняя доставка:"
+msgstr "Last Delivery:"
+
+#: users/templates/users/user_info_modal.html:28
+msgid "Количество заказов:"
+msgstr "Number of Orders:"
+
+#: users/views.py:124
+msgid "Заполните все обязательные поля."
+msgstr "Please fill in all mandatory fields."
+
+#: users/views.py:130
+msgid "Пользователь с таким именем уже существует."
+msgstr "A user with this name already exists."
+
+#: users/wagtail_hooks.py:24
+msgid "Пароль (только при создании / смене)"
+msgstr "Password (only when creating/changing)"
+
+#: users/wagtail_hooks.py:93 users/wagtail_hooks.py:114
+#: users/wagtail_hooks.py:123
+msgid "Метод не разрешён"
+msgstr "Method not allowed"
+
+#notification/models.py
+msgid "Группы уведомлений"
+msgstr "Notification groups"
+
+msgid "Группа уведомлений"
+msgstr "Notification Group"
+
+msgid "Название группы"
+msgstr "Group name"
+
+msgid "Название товара"
+msgstr "Product Name"
+
+msgid "Слаг (URL)"
+msgstr "Slug (URL)"
+
+msgid "Цена"
+msgstr "Price"
+
+msgid "Цена со скидкой"
+msgstr "Discounted price"
+
+msgid "Количество на складе"
+msgstr "Quantity in stock"
+
+msgid "Изображение"
+msgstr "Image"
+
+msgid "Выберите Файл"
+msgstr "Select a File"
+
+msgid "Файл не выбран"
+msgstr "The file is not selected"
+
+msgid "Создать пользователя"
+msgstr "Create a user"
+
+msgid "Редактировать"
+msgstr "Edit"
+
+msgid "Администратор"
+msgstr "Administrator"
+
+msgid "Название категории"
+msgstr "Category name"
+
+msgid "Описание категории"
+msgstr "Description of the category"
+
+msgid "Скидка"
+msgstr "Discount"
+
+msgid "Фиксированная скидка"
+msgstr "Fixed discount"
+
+msgid "Лимит использований"
+msgstr "Usage limit"
+
+msgid "Шаблон уведомления"
+msgstr "Notification Template"
+
+msgid "Уведомление"
+msgstr "Notification"
+
+msgid "Подписки на товары"
+msgstr "Product subscriptions"
+
+msgid "Подписка на товар"
+msgstr "Product subscription"
+
+msgid "Импортировать"
+msgstr "Import"
+
+msgid "Добавить"
+msgstr "Add"
+
+msgid "Правка"
+msgstr "Correction"
+
+msgid "Поиск по имени, email, телефону..."
+msgstr "Search by name, email, phone..."
+
+msgid "Скидка (%)"
+msgstr "Discount (%)"
+
+msgid "Тип уведомления"
+msgstr "Notification type"
+
+msgid "Отправить всем"
+msgstr "Send to all"
+
+msgid "по умолчанию"
+msgstr "by default"
+
+msgid "Отзывы"
+msgstr "Reviews"
+
+msgid "Отзыв"
+msgstr "Feedback"
+
+msgid "сесси"
+msgstr "sessions"

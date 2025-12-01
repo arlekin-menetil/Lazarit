@@ -9,8 +9,10 @@ from django.http import JsonResponse, HttpResponseBadRequest
 from django.shortcuts import get_object_or_404, render
 from django.template.loader import render_to_string
 from django.urls import path, reverse
-
 from django.utils.translation import gettext_lazy as _
+import logging
+
+logger = logging.getLogger(__name__)
 User = get_user_model()
 
 
@@ -63,6 +65,7 @@ def all_users_view(request):
     elif role == "user":
         users = users.filter(is_superuser=False, is_courier=False)
 
+    # AJAX — отдаём только строки таблицы
     if request.headers.get("X-Requested-With") == "XMLHttpRequest":
         html = render_to_string(
             "users/partials/users_table_rows.html",
@@ -84,11 +87,17 @@ def add_user_view(request):
         return render(request, "users/user_form.html", {"form": form, "form_mode": "add"})
 
     if request.method == "POST":
-        form = UserForm(request.POST)
-        if form.is_valid():
-            form.save()
-            return JsonResponse({"success": True})
-        return JsonResponse({"success": False, "errors": form.errors}, status=400)
+        try:
+            form = UserForm(request.POST)
+            if form.is_valid():
+                form.save()
+                return JsonResponse({"success": True})
+            # валидные ошибки формы
+            return JsonResponse({"success": False, "errors": form.errors}, status=400)
+        except Exception as e:
+            # логируем и возвращаем JSON с сообщением об ошибке
+            logger.exception("Error in add_user_view")
+            return JsonResponse({"success": False, "error": str(e)}, status=500)
 
     return HttpResponseBadRequest(_('Метод не разрешён'))
 
@@ -105,11 +114,15 @@ def edit_user_view(request, user_id):
         return render(request, "users/user_form.html", {"form": form, "form_mode": "edit", "user_obj": user})
 
     if request.method == "POST":
-        form = UserForm(request.POST, instance=user)
-        if form.is_valid():
-            form.save()
-            return JsonResponse({"success": True})
-        return JsonResponse({"success": False, "errors": form.errors}, status=400)
+        try:
+            form = UserForm(request.POST, instance=user)
+            if form.is_valid():
+                form.save()
+                return JsonResponse({"success": True})
+            return JsonResponse({"success": False, "errors": form.errors}, status=400)
+        except Exception as e:
+            logger.exception("Error in edit_user_view")
+            return JsonResponse({"success": False, "error": str(e)}, status=500)
 
     return HttpResponseBadRequest(_('Метод не разрешён'))
 
@@ -121,9 +134,13 @@ def edit_user_view(request, user_id):
 def delete_user_view(request, user_id):
     if request.method != "POST":
         return HttpResponseBadRequest(_('Метод не разрешён'))
-    user = get_object_or_404(User, id=user_id)
-    user.delete()
-    return JsonResponse({"success": True})
+    try:
+        user = get_object_or_404(User, id=user_id)
+        user.delete()
+        return JsonResponse({"success": True})
+    except Exception as e:
+        logger.exception("Error in delete_user_view")
+        return JsonResponse({"success": False, "error": str(e)}, status=500)
 
 
 # ----------------------------
@@ -139,18 +156,19 @@ def user_info_view(request, user_id):
     last_delivery = None
 
     try:
-        from orders.models import Order  # модель заказов
+        from orders.models import Order  # модель заказов (опционально)
         orders_qs = Order.objects.filter(user_id=user.id)
         orders_count = orders_qs.count()
 
-        if user.is_courier:
+        if getattr(user, "is_courier", False):
             courier_completed_orders = Order.objects.filter(courier_id=user.id, status="delivered").count()
             courier_active_orders = Order.objects.filter(courier_id=user.id).exclude(status="delivered").count()
             last_order = Order.objects.filter(courier_id=user.id, status="delivered").order_by("-delivered_at").first()
             if last_order:
                 last_delivery = last_order.delivered_at
     except Exception:
-        pass
+        # не критично — просто показываем мало данных
+        logger.debug("orders not available or error while fetching orders", exc_info=True)
 
     html = render_to_string(
         "users/user_info_modal.html",
