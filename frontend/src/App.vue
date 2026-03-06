@@ -1,85 +1,124 @@
 <script setup>
-import { RouterLink, RouterView } from 'vue-router'
-import HelloWorld from './components/HelloWorld.vue'
+import { ref, onMounted } from "vue"
+import { RouterView } from "vue-router"
+
+// ================== LAYOUT ==================
+import Header from "@/components/layout/Header.vue"
+import CatalogMenu from "@/components/layout/CatalogDrawer.vue"
+import TopNavLinks from "@/components/layout/TopNavLinks.vue"
+import ServicesMenu from "@/components/layout/ServicesMenu.vue"
+import Footer from "@/components/layout/Footer.vue"
+
+// ================== MODALS ==================
+import FeedbackModal from "@/components/feedback/FeedbackModal.vue"
+import SmartphoneSetupModal from "@/components/modals/SmartphoneSetupModal.vue"
+import AuthModal from "@/components/auth/AuthModal.vue"
+
+// ================== STORES ==================
+import { useThemeStore } from "@/stores/theme"
+import { useAuthModalStore } from "@/stores/authModal"
+
+const themeStore = useThemeStore()
+const authModal = useAuthModalStore()
+
+onMounted(() => {
+  themeStore.init()
+})
+
+// ================== MENUS ==================
+const catalogOpen = ref(false)
+const servicesOpen = ref(false)
+
+// ================== MODALS STATE ==================
+const feedbackOpen = ref(false)
+const smartphoneSetupOpen = ref(false)
+
+// ================== MENU LOGIC ==================
+const toggleCatalog = () => {
+  catalogOpen.value = !catalogOpen.value
+  if (catalogOpen.value) servicesOpen.value = false
+}
+
+const toggleServices = () => {
+  servicesOpen.value = !servicesOpen.value
+  if (servicesOpen.value) catalogOpen.value = false
+}
+
+const closeAllMenus = () => {
+  catalogOpen.value = false
+  servicesOpen.value = false
+}
+
+// ================== OPEN MODALS ==================
+const openFeedback = () => {
+  feedbackOpen.value = true
+  servicesOpen.value = false
+}
+
+const openSmartphoneSetup = () => {
+  smartphoneSetupOpen.value = true
+  servicesOpen.value = false
+}
 </script>
 
 <template>
-  <header>
-    <img alt="Vue logo" class="logo" src="@/assets/logo.svg" width="125" height="125" />
+  <div
+    class="
+      min-h-screen
+      flex flex-col
+      bg-white text-gray-900
+      dark:bg-[#0d1520] dark:text-white
+      transition-colors duration-300
+    "
+  >
+    <!-- ================= HEADER ================= -->
+    <Header
+      :open="catalogOpen"
+      @toggleCatalog="toggleCatalog"
+      @open-auth="authModal.show('login')"
+    />
 
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
+    <!-- ================= TOP NAV ================= -->
+    <TopNavLinks
+      :servicesOpen="servicesOpen"
+      @toggleServices="toggleServices"
+    />
 
-      <nav>
-        <RouterLink to="/">Home</RouterLink>
-        <RouterLink to="/about">About</RouterLink>
-      </nav>
-    </div>
-  </header>
+    <!-- ================= DRAWERS ================= -->
+    <CatalogMenu
+      :open="catalogOpen"
+      @close="closeAllMenus"
+    />
 
-  <RouterView />
+    <ServicesMenu
+      :open="servicesOpen"
+      @close="closeAllMenus"
+      @open-feedback="openFeedback"
+      @open-smartphone-setup="openSmartphoneSetup"
+    />
+
+    <!-- ================= GLOBAL MODALS ================= -->
+    <FeedbackModal v-model:open="feedbackOpen" />
+    <SmartphoneSetupModal v-model:open="smartphoneSetupOpen" />
+
+    <!-- 🔐 AUTH MODAL (ГЛОБАЛЬНО, 1 РАЗ) -->
+    <AuthModal />
+
+    <!-- ================= CONTENT ================= -->
+    <main
+      class="
+        flex-grow
+        mx-auto
+        w-full
+        px-4 py-6
+        max-w-full
+        xl:max-w-[calc(100%-80px)]
+      "
+    >
+      <RouterView />
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <Footer />
+  </div>
 </template>
-
-<style scoped>
-header {
-  line-height: 1.5;
-  max-height: 100vh;
-}
-
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
-}
-
-nav {
-  width: 100%;
-  font-size: 12px;
-  text-align: center;
-  margin-top: 2rem;
-}
-
-nav a.router-link-exact-active {
-  color: var(--color-text);
-}
-
-nav a.router-link-exact-active:hover {
-  background-color: transparent;
-}
-
-nav a {
-  display: inline-block;
-  padding: 0 1rem;
-  border-left: 1px solid var(--color-border);
-}
-
-nav a:first-of-type {
-  border: 0;
-}
-
-@media (min-width: 1024px) {
-  header {
-    display: flex;
-    place-items: center;
-    padding-right: calc(var(--section-gap) / 2);
-  }
-
-  .logo {
-    margin: 0 2rem 0 0;
-  }
-
-  header .wrapper {
-    display: flex;
-    place-items: flex-start;
-    flex-wrap: wrap;
-  }
-
-  nav {
-    text-align: left;
-    margin-left: -1rem;
-    font-size: 1rem;
-
-    padding: 1rem 0;
-    margin-top: 1rem;
-  }
-}
-</style>

@@ -1,0 +1,31 @@
+/* ===============================
+   GLOBAL THEME VARIABLES
+   =============================== */
+
+:root {
+  --bg-main: #ffffff;
+  --bg-secondary: #f3f4f6;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+}
+
+/* ===============================
+   DARK THEME
+   =============================== */
+
+html.dark {
+  --bg-main: #0f1621;
+  --bg-secondary: #0b1320;
+  --text-main: #ffffff;
+  --text-muted: #9ca3af;
+}
+
+/* ===============================
+   APPLY TO BODY
+   =============================== */
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
